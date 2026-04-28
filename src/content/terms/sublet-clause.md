@@ -31,10 +31,10 @@ Sublet clauses become critical after hail or storm damage when:
 
 In Queensland, where investment properties are common, many landlords hold standard home insurance rather than dedicated landlord cover, leaving them exposed to sublet clause issues.
 
-## Your Rights Under Australian Law
+## Protections Under Australian Law
 
 Under the *Insurance Contracts Act 1984*, an insurer cannot deny a claim for non-disclosure of subletting unless the non-disclosure was fraudulent or materially affected the insurer's risk assessment. However, the insurer may adjust the claim to reflect what they would have charged had they known.
 
 ## How Rebuild Relief Helps
 
-We review your policy wording before lodging a claim to identify sublet clause risks early. If an insurer attempts to deny or reduce a hail damage claim on sublet clause grounds, we assess whether the denial is lawful and advocate for the maximum entitlement under your policy.
+We review your policy wording before lodging a claim to identify sublet clause risks early. If an insurer attempts to deny or reduce a hail damage claim on sublet clause grounds, we review the insurer's position and advocate for a fair outcome under your policy terms.

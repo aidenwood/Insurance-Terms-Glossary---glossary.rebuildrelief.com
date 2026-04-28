@@ -33,8 +33,8 @@ Some insurance policies are specifically "indemnity contracts" — they will onl
 
 ## Check Your Policy
 
-Understanding whether your policy offers indemnity or replacement cover is crucial BEFORE making a claim. The difference can be tens of thousands of dollars on a major hail damage claim.
+It can be helpful to understand whether your policy offers indemnity or replacement cover, as this may significantly affect claim outcomes. The difference can be tens of thousands of dollars on a major hail damage claim.
 
-## Rebuild Relief's Advice
+## Rebuild Relief Tip
 
-We help homeowners understand their policy basis and ensure indemnity calculations are fair. We challenge excessive depreciation deductions and advocate for the maximum legitimate payout.
+We help homeowners understand their policy basis and review indemnity calculations. Where we identify concerns about depreciation deductions, we advocate on behalf of the homeowner for a fair outcome.

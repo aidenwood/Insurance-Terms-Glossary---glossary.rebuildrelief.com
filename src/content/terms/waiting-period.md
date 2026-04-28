@@ -35,6 +35,6 @@ Hail damage is generally covered from the policy start date without a waiting pe
 - Increasing your cover may trigger a waiting period for the additional amount
 - Switching insurers may trigger a waiting period for some cover types
 
-## Rebuild Relief's Advice
+## Rebuild Relief Tip
 
-Don't wait until storm season to arrange or change your insurance. If there's a waiting period for flood or storm cover, you could be unprotected during the highest-risk months.
+Policyholders may wish to arrange or review their insurance well before storm season to avoid potential waiting period gaps.

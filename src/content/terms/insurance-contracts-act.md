@@ -28,17 +28,17 @@ Since 2022, unfair terms in insurance contracts can be declared void.
 
 ## How It Protects Hail Damage Claimants
 
-- Insurers cannot unreasonably delay claim decisions
+- Insurers are expected to handle claims within reasonable timeframes under the Act
 - Exclusions must be clearly stated in the policy
-- Betterment deductions must be reasonable
-- The insurer must prove an exclusion applies (the burden is on them)
-- You have the right to dispute decisions through established processes
+- Betterment deductions are generally expected to be reasonable
+- Generally, the burden of proving that an exclusion applies rests with the insurer
+- There are established processes available for disputing insurer decisions, including Internal Dispute Resolution and AFCA
 
 ## Key Sections to Know
 
-- **Section 54**: Prevents insurers from denying claims based on technicalities that did not contribute to the loss
-- **Section 57**: Requires insurers to pay within a reasonable time
+- **Section 54**: Limits an insurer's ability to refuse a claim based on certain acts or omissions of the insured, particularly where those did not cause or contribute to the loss. The application of this section depends on the specific circumstances.
+- **Section 57**: Provides that interest may be payable on claims that are not settled within a reasonable time
 
 ## Rebuild Relief's Knowledge
 
-Our team understands the Insurance Contracts Act thoroughly. We use this knowledge to protect homeowners' rights and challenge insurer decisions that do not comply with the law.
+Our team is familiar with the Insurance Contracts Act and how it applies to hail and storm damage claims. We use this knowledge to advocate for fair outcomes in the claims management process.

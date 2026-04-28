@@ -41,4 +41,4 @@ Sarking damage is one of the most commonly missed items in storm damage claims b
 
 ## How Rebuild Relief Helps
 
-We always investigate sarking condition as part of a thorough roof damage assessment. If sarking has been compromised, we ensure it is included in the repair scope with materials that meet current BCA standards for your climate zone.
+We always investigate sarking condition as part of a thorough roof damage assessment. If sarking has been compromised, we advocate for it to be included in the repair scope with materials that meet current BCA standards for your climate zone.

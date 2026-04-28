@@ -34,4 +34,4 @@ Some Australian home insurance policies do not include an average clause. Instea
 
 ## The Danger for Hail Claims
 
-Even a partial claim for hail damage can be significantly reduced by the average clause. This makes adequate insurance coverage essential, not optional.
+Even a partial claim for hail damage can be significantly reduced by the average clause. This highlights the importance of reviewing your sum insured regularly to help avoid potential shortfalls.

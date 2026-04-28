@@ -31,8 +31,8 @@ A **cash settlement** is when your insurer pays you a lump sum instead of arrang
 
 ## Cash Settlements in Hail Claims
 
-After major hail events in Queensland, insurers sometimes offer cash settlements when their approved repairer networks are overwhelmed. **Be cautious**: cash settlement offers are often significantly below the true cost of professional repairs.
+After major hail events in Queensland, insurers sometimes offer cash settlements when their approved repairer networks are overwhelmed. It is worth comparing any cash settlement offer against independent repair quotes, as there can sometimes be a gap between the offer and the actual cost of professional repairs.
 
-## Rebuild Relief's Advice
+## Rebuild Relief Tip
 
-We recommend having your own repair quotes before accepting any cash settlement offer. Our team can review the insurer's offer and negotiate a fair amount that covers the actual cost of restoring your property.
+It can be helpful to obtain your own repair quotes before deciding on a cash settlement offer, so you can make an informed comparison. Our team can review the insurer's offer and negotiate a fair amount that covers the actual cost of restoring your property.

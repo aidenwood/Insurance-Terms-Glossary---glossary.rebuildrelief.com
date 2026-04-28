@@ -7,7 +7,7 @@ letter: "R"
 relatedTerms: ["sum-insured", "underinsurance", "building-insurance", "quantity-surveyor"]
 ---
 
-The **rebuild cost** is the total estimated cost to completely demolish and rebuild your property from scratch. This figure should form the basis of your sum insured.
+The **rebuild cost** is the total estimated cost to completely demolish and rebuild your property from scratch. This figure is commonly used as the basis for setting the sum insured on a building insurance policy.
 
 ## What Rebuild Cost Includes
 

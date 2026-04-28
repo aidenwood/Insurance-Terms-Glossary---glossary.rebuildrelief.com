@@ -32,4 +32,4 @@ Claims managers typically charge a percentage of the claim settlement or a fixed
 
 ## Rebuild Relief's Approach
 
-As Queensland's specialist hail and storm damage claims managers, we combine insurance expertise with building knowledge to ensure every claim achieves the best possible outcome for the homeowner.
+As Queensland's specialist hail and storm damage claims managers, we combine insurance expertise with building knowledge to work toward the best possible outcome for every homeowner.

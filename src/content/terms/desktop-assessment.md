@@ -23,7 +23,7 @@ Insurers typically opt for desktop assessments in the following situations:
 - **Hidden damage is missed** -- roof cavity damage, internal water ingress, and structural issues are rarely visible in photos
 - **Under-scoping** -- without a physical inspection, the scope of works often captures only the most obvious damage
 - **Reliance on policyholder photos** -- homeowners may not know what to photograph or how to access damaged areas like roofs
-- **Lower settlement offers** -- desktop assessments frequently produce repair estimates below the true cost of reinstatement
+- **Lower settlement offers** -- desktop assessments may produce repair estimates that do not capture the full extent of damage, potentially resulting in lower initial settlement offers
 
 ## Desktop vs Field Assessment
 

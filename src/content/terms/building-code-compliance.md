@@ -33,4 +33,4 @@ Queensland has specific building codes for cyclone and storm resistance. After a
 
 ## Rebuild Relief's Approach
 
-We ensure building code compliance costs are factored into your claim from the outset, preventing unexpected out-of-pocket expenses during the repair process.
+We work to have building code compliance costs factored into your claim from the outset, preventing unexpected out-of-pocket expenses during the repair process.

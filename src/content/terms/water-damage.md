@@ -30,7 +30,7 @@ relatedTerms: ["hail-damage", "consequential-damage", "mould", "roof-damage", "e
 Water damage caused by an insured event (hail breaking the roof) is covered. However:
 - Pre-existing leaks are not covered
 - Damage from lack of maintenance is excluded
-- You must mitigate to prevent further water damage
+- Policyholders are generally expected to take reasonable steps to prevent further water damage
 
 ## Documenting Water Damage
 
@@ -41,4 +41,4 @@ Water damage caused by an insured event (hail breaking the roof) is covered. How
 
 ## Rebuild Relief's Water Damage Management
 
-We ensure all water damage — both visible and hidden — is documented and included in the claim scope. Early intervention prevents minor water ingress from becoming a major mould and structural problem.
+We work to identify and document all water damage — both visible and hidden — for inclusion in the claim scope. Early intervention prevents minor water ingress from becoming a major mould and structural problem.

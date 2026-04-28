@@ -21,7 +21,7 @@ Most Australian home insurance policies cap ALE at a percentage of your sum insu
 
 ## When ALE Applies to Hail Claims
 
-If a severe hailstorm causes structural damage that makes your home unsafe — such as a collapsed ceiling from water ingress — your insurer should cover your temporary accommodation while repairs are completed.
+If a severe hailstorm causes structural damage that makes your home unsafe — such as a collapsed ceiling from water ingress — your insurer may cover your temporary accommodation while repairs are completed, subject to your policy terms and any applicable sub-limits.
 
 ## Tips from Rebuild Relief
 

@@ -46,4 +46,4 @@ The cheapest premium is not always the best value. Consider:
 
 ## Rebuild Relief Tip
 
-Don't avoid claiming to "save" on premiums when you have significant hail damage. A roof replacement worth $20,000+ far outweighs a potential premium increase of $200-$500.
+Consider the full picture before deciding whether to lodge a claim. While premium increases are a concern, significant damage left unrepaired can lead to greater costs over time. Each situation is different — weigh the potential repair cost against your excess and possible premium changes.

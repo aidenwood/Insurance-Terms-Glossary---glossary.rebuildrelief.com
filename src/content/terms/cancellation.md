@@ -12,7 +12,7 @@ relatedTerms: ["premium", "cooling-off-period", "policy", "policyholder"]
 ## Policyholder Cancellation
 
 - You can cancel your policy at any time
-- Entitled to a pro-rata refund of unused premium
+- You may be entitled to a pro-rata refund of unused premium, depending on your policy terms
 - During the cooling-off period: full refund
 - After cooling-off: refund minus reasonable administration costs
 
@@ -40,6 +40,6 @@ Important considerations:
 - A cancelled policy remains in your insurance history
 - Future insurers may ask about cancelled policies
 
-## Rebuild Relief's Advice
+## Rebuild Relief Tip
 
-Never cancel your home insurance without having replacement cover in place, especially during Queensland's storm season. A single uninsured hailstorm can cause damage worth tens of thousands of dollars.
+Consider carefully before cancelling your home insurance, and be aware of any gap in cover, particularly during Queensland's storm season. A single uninsured hailstorm can cause damage worth tens of thousands of dollars.

@@ -37,4 +37,4 @@ After major hail events, insurers frequently request statutory declarations to s
 
 ## How Rebuild Relief Helps
 
-Rebuild Relief assists clients in preparing accurate, comprehensive statutory declarations that meet legal requirements. We ensure all relevant facts are included, help locate authorised witnesses, and make certain the document supports your claim effectively without exposing you to unnecessary risk.
+Rebuild Relief assists clients in gathering the information needed for statutory declarations and can help coordinate the process. We recommend seeking independent legal advice if you are unsure about the content of a statutory declaration. We aim to include all relevant facts, help locate authorised witnesses, and make certain the document supports your claim effectively without exposing you to unnecessary risk.

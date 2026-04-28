@@ -39,4 +39,4 @@ The proximate cause is often disputed when:
 
 ## Rebuild Relief's Expertise
 
-Establishing the correct proximate cause is critical for hail claims. We ensure the evidence clearly links the damage to the insured hail event, countering any attempts to attribute damage to uninsured causes.
+Establishing the correct proximate cause is critical for hail claims. We work to build evidence that clearly links the damage to the insured hail event, and challenge attributions to uninsured causes where the evidence supports doing so.

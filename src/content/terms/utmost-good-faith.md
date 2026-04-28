@@ -21,26 +21,26 @@ relatedTerms: ["insurance-contracts-act", "duty-of-disclosure", "claim", "disput
 - Assess claims fairly and promptly
 - Not unreasonably deny or delay claims
 - Communicate decisions clearly
-- Act in the policyholder's interests, not just their own
+- Consider the policyholder's legitimate interests alongside their own
 - Handle vulnerable customers with care
 
 ## Legal Basis
 
 Section 13 of the Insurance Contracts Act 1984 requires every insurance contract to be a contract of utmost good faith. This means:
 
-- The insurer cannot rely on a policy term that would be unfair
+- An insurer may not be able to rely on a policy term if doing so would be inconsistent with the duty of utmost good faith
 - Claims must be handled with genuine consideration
-- The insurer cannot use delay as a negotiation tactic
+- Using delay as a negotiation tactic may breach the duty of utmost good faith
 
 ## When Utmost Good Faith Is Breached
 
 Examples of insurer breaches:
 - Unreasonable delays in assessing claims
-- Lowball cash settlement offers
+- Settlement offers that do not reasonably reflect the cost of reinstatement
 - Refusing to provide reasons for claim denial
 - Applying exclusions unfairly
 - Failing to communicate claim progress
 
 ## Rebuild Relief and Utmost Good Faith
 
-We hold insurers to their duty of utmost good faith in every interaction. When we see this duty being breached, we escalate through appropriate channels to protect our clients' rights.
+We monitor insurer conduct against the standard of utmost good faith. When we have concerns about how a claim is being handled, we escalate through appropriate channels to advocate for a fair outcome.

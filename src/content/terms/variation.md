@@ -36,4 +36,4 @@ A **variation** is a formal change or addition to the original approved scope of
 
 ## How Rebuild Relief Manages Variations
 
-We document variations thoroughly with photographic evidence and detailed costings, presenting them to insurers in a format that supports approval. When disputes arise over whether a variation is covered, we advocate firmly on the policyholder's behalf using policy wording and relevant legislation.
+We document variations thoroughly with photographic evidence and detailed costings, presenting them to insurers in a format that supports approval. When disputes arise over whether a variation is covered, we advocate on the policyholder's behalf, referencing the policy wording and applicable industry standards.

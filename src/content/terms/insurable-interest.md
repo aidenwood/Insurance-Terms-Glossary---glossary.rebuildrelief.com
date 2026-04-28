@@ -7,7 +7,7 @@ letter: "I"
 relatedTerms: ["policyholder", "policy", "claim", "building-insurance"]
 ---
 
-**Insurable interest** is a legal requirement meaning you must have a genuine financial stake in the property being insured. Without insurable interest, an insurance contract is void.
+**Insurable interest** is a legal requirement meaning you must have a genuine financial stake in the property being insured. Without insurable interest, an insurance contract may be invalid or unenforceable.
 
 ## Who Has Insurable Interest
 
@@ -33,4 +33,4 @@ Common insurable interest questions:
 
 ## Rebuild Relief Tip
 
-Ensure the correct entity holds the insurance policy. For example, if a property is owned by a trust or company, the policy should be in the trust or company name to ensure valid insurable interest.
+The entity that holds the insurance policy should generally be the entity with the insurable interest. For properties held in trusts or company structures, it may be worth seeking professional advice to ensure the policy is correctly set up.

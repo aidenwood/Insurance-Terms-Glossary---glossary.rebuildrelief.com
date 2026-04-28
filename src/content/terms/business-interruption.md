@@ -41,4 +41,4 @@ Standard home insurance does not include business interruption cover. If you ope
 
 ## Rebuild Relief Tip
 
-If you run a business from your home, ensure you have appropriate business insurance in addition to your home policy. Standard home insurance typically excludes business-related losses.
+If you run a business from your home, it may be worth considering whether you need separate business insurance in addition to your home policy. A licensed insurance broker can advise on what coverage is appropriate for your situation. Standard home insurance typically excludes business-related losses.

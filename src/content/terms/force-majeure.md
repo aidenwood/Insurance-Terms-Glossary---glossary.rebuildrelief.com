@@ -33,6 +33,6 @@ Following a significant hailstorm, you may encounter force majeure in:
 - Contractor inability to meet promised deadlines
 - Supply chain disruptions for roofing materials
 
-## Your Rights
+## Key Protections
 
-Force majeure does not affect your insurance claim itself — your insurer is still obligated to assess and pay valid claims regardless of the event scale. However, repair timelines may be legitimately extended.
+Force majeure does not affect your insurance claim itself — your insurer is generally still required to assess and process claims in accordance with your policy terms, regardless of the event scale. However, repair timelines may be legitimately extended.

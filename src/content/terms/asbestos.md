@@ -41,4 +41,4 @@ Most home building insurance policies cover the cost of asbestos removal when it
 
 ## How Rebuild Relief Helps
 
-We identify when asbestos is likely present and ensure your claim includes proper testing, licensed removal, disposal fees, and replacement with compliant modern materials. We do not allow insurers to cut corners on asbestos safety.
+We identify when asbestos is likely present and ensure your claim includes proper testing, licensed removal, disposal fees, and replacement with compliant modern materials. We advocate strongly for proper asbestos safety standards to be maintained throughout the claims and repair process.

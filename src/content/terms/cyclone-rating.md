@@ -39,4 +39,4 @@ While cyclone ratings primarily address wind resistance, they are relevant to ha
 
 ## How Rebuild Relief Helps
 
-We understand the building standards that apply to each wind region across Queensland. When managing your claim, we ensure repair scopes account for the correct cyclone rating, so your property is restored to the standard required by law -- not just patched to a lower specification.
+We understand the building standards that apply to each wind region across Queensland. When managing your claim, we work to confirm repair scopes account for the correct cyclone rating, so your property is restored to the standard required by law -- not just patched to a lower specification.

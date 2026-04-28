@@ -45,4 +45,4 @@ Flashing repairs must be included in any comprehensive scope of works. Insurers 
 
 ## How Rebuild Relief Helps
 
-We ensure all flashing is inspected and documented as part of your claim. Our assessors check every junction and penetration point, because missed flashing damage leads to leaks and further damage down the track.
+We work to have all flashing inspected and documented as part of your claim. Our assessors check every junction and penetration point, because missed flashing damage leads to leaks and further damage down the track.

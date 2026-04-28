@@ -28,7 +28,7 @@ relatedTerms: ["contents-insurance", "sum-insured", "underinsurance", "hail-dama
 
 ## Sum Insured
 
-Your sum insured should reflect the full cost of rebuilding your home, including:
+It is generally recommended that the sum insured reflects the estimated full cost of rebuilding the home, including:
 - Demolition and site clearance
 - Materials and labour
 - Professional fees (architect, engineer)
@@ -45,4 +45,4 @@ After a hailstorm, building insurance covers repair or replacement of:
 
 ## Rebuild Relief Tip
 
-Review your sum insured regularly — building costs in Queensland have increased significantly in recent years. Underinsurance is one of the biggest risks for homeowners.
+Homeowners may wish to review their sum insured periodically, as building costs can change over time. Industry bodies have noted that underinsurance can be a significant concern.

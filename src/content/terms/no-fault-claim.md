@@ -7,7 +7,7 @@ letter: "N"
 relatedTerms: ["claim", "no-claim-bonus", "premium", "hail-damage"]
 ---
 
-A **no-fault claim** is a claim where the damage was not caused by any action or negligence of the policyholder — such as a hailstorm damaging the roof. The policyholder did nothing wrong and should not be penalised.
+A **no-fault claim** is a claim where the damage was not caused by any action or negligence of the policyholder — such as a hailstorm damaging the roof. The policyholder did not cause the damage.
 
 ## No-Fault Claims in Home Insurance
 
@@ -31,4 +31,4 @@ In theory, no-fault claims should not penalise the policyholder. In practice:
 
 ## Rebuild Relief's Perspective
 
-Homeowners should never feel reluctant to claim for genuine hail damage. This is exactly what you pay your premium for. We encourage all eligible homeowners to pursue their claims fully, as hail damage will only worsen over time if left unrepaired.
+Homeowners should never feel reluctant to claim for genuine hail damage. This is exactly what you pay your premium for. We are available to assist homeowners who wish to pursue hail damage claims. In many cases, unrepaired hail damage can deteriorate over time, potentially leading to further issues.

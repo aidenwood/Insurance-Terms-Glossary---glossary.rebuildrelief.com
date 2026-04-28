@@ -41,4 +41,4 @@ The BoM records hail events and estimated hail sizes. This data can support your
 
 ## Rebuild Relief's Resources
 
-We maintain detailed records of weather events across Queensland, including hail size reports, BOM data, and damage patterns. This data helps us build strong claims and counter insurer challenges about event severity.
+We maintain detailed records of weather events across Queensland, including hail size reports, BOM data, and damage patterns. This data helps us support claims and respond to insurer queries about event severity.

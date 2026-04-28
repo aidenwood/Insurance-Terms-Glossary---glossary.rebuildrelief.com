@@ -29,9 +29,4 @@ General insurance in Australia is regulated by:
 
 ## Choosing General Insurance
 
-When selecting home insurance in hail-prone areas of Queensland, consider:
-- Sum insured adequacy
-- Storm and hail coverage specifics
-- Cosmetic damage exclusions
-- Excess amounts
-- Claims process reputation
+Homeowners may wish to speak with a licensed insurance broker or financial adviser about selecting appropriate cover for their circumstances.

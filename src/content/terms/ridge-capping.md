@@ -46,4 +46,4 @@ A compromised ridge cap allows water to enter the roof at its highest point. Wat
 
 ## How Rebuild Relief Helps
 
-We ensure every ridge cap is inspected closely and all damage is documented, including cracking, pointing failure, and displacement. We advocate for full replacement where partial repairs would leave the roof vulnerable.
+We work to have every ridge cap inspected closely and all damage is documented, including cracking, pointing failure, and displacement. We advocate for full replacement where partial repairs would leave the roof vulnerable.

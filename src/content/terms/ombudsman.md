@@ -13,7 +13,7 @@ The **ombudsman** for insurance disputes in Australia is the Australian Financia
 
 - Resolves disputes between consumers and financial firms
 - Provides a free, independent dispute resolution service
-- Can make binding decisions on financial service providers
+- Can make decisions that are binding on the financial service provider if the complainant chooses to accept them
 - Handles complaints about insurance claims, decisions, and service
 
 ## When to Contact AFCA
@@ -26,9 +26,9 @@ You can lodge a complaint with AFCA when:
 
 ## What AFCA Can Do
 
-- Order the insurer to pay your claim
-- Order additional compensation
-- Require the insurer to reassess your claim
+- Determine that the insurer should pay your claim
+- Award additional compensation
+- Determine that the insurer should reassess your claim
 - Make recommendations for improved processes
 
 ## AFCA Limits
@@ -47,4 +47,4 @@ Common hail damage disputes escalated to AFCA:
 
 ## Rebuild Relief and AFCA
 
-We have experience navigating the AFCA process and can assist in preparing submissions when an insurer dispute needs to be escalated.
+We have experience supporting clients through the AFCA process and can help coordinate the information and documentation needed when an insurer dispute is escalated.

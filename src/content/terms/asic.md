@@ -31,8 +31,8 @@ ASIC regulates the conduct of insurers and their representatives by overseeing:
 
 Queensland homeowners making hail or storm damage claims benefit from ASIC oversight because:
 
-- Insurers cannot unreasonably delay claim decisions without accountability
-- Misleading policy exclusions can be challenged
+- ASIC's oversight means insurers may face consequences for unreasonable delays in claim decisions
+- There are regulatory mechanisms to address policy exclusions that may be misleading
 - If your insurer engages in unfair claims practices, ASIC has enforcement powers including civil penalties
 - The 2021 reforms specifically addressed concerns about poor claims handling after natural disasters
 
@@ -42,4 +42,4 @@ ASIC works alongside the Insurance Council of Australia's General Insurance Code
 
 ## How Rebuild Relief Helps
 
-We hold insurers accountable to the regulatory standards set by ASIC. If your storm damage claim is being handled unfairly, we understand your rights under the current regulatory framework and can guide you through escalation to internal dispute resolution or AFCA.
+We hold insurers accountable to the regulatory standards set by ASIC. If your storm damage claim is being handled unfairly, we understand the regulatory framework and can help you navigate the escalation process, including referring you to legal professionals where appropriate to internal dispute resolution or AFCA.

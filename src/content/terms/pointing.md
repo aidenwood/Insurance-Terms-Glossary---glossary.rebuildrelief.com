@@ -47,4 +47,4 @@ The Building Code of Australia and AS 2050 now recommend mechanical fixing of ri
 
 ## How Rebuild Relief Helps
 
-We inspect all ridge and hip lines for pointing damage and document cracking, displacement, and erosion caused by the storm event. We ensure re-pointing is scoped to current standards, and we push back when insurers try to minimise this essential repair item.
+We inspect all ridge and hip lines for pointing damage and document cracking, displacement, and erosion caused by the storm event. We advocate for re-pointing to be scoped to current standards, and we push back when insurers try to minimise this essential repair item.

@@ -40,4 +40,4 @@ Many policies in cyclone-prone regions carry a specific **cyclone excess** or **
 
 ## How Rebuild Relief Helps
 
-After a tropical cyclone, we help Queensland homeowners navigate the overlapping damage types and ensure each element of their claim is correctly categorised and covered. We advocate to ensure insurers do not unfairly attribute wind-driven damage to flood exclusions, and we ensure repair scopes meet the cyclone-rated building standards required for the property's wind region.
+After a tropical cyclone, we help Queensland homeowners navigate the overlapping damage types and ensure each element of their claim is correctly categorised and covered. We advocate on behalf of policyholders when there are concerns that wind-driven damage may have been incorrectly attributed to flood exclusions, and we work with builders to help confirm that repair scopes align with the cyclone-rated building standards required for the property's wind region.

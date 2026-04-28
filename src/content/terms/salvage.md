@@ -30,7 +30,9 @@ When accepting a cash settlement:
 - The settlement amount may be reduced to account for salvage value
 - Negotiate whether salvage value was already deducted from the offer
 
-## Your Rights
+## General Principles
+
+Subject to your specific policy terms, the following generally applies:
 
 - You do not have to hand over damaged materials before the claim is settled
 - The insurer should inform you of any salvage deductions

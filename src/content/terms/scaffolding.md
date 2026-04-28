@@ -37,4 +37,4 @@ Queensland's Work Health and Safety Act 2011 requires that scaffolding over four
 
 ## How Rebuild Relief Helps
 
-We ensure scaffolding is properly scoped and costed in your claim. If an insurer tries to exclude or reduce scaffolding allowances, we advocate for the full cost required to complete repairs safely and in compliance with Australian standards.
+We work to have scaffolding properly scoped and costed in your claim. If an insurer tries to exclude or reduce scaffolding allowances, we advocate for the full cost required to complete repairs safely and in compliance with Australian standards.

@@ -21,7 +21,7 @@ A **condition precedent** is a requirement that must be satisfied before an insu
 ## Conditions Precedent and the Insurance Contracts Act
 
 Section 54 of the Insurance Contracts Act provides important protection:
-- An insurer cannot refuse a claim based on breach of a condition that did not cause or contribute to the loss
+- Under Section 54 of the Insurance Contracts Act, an insurer's ability to refuse a claim based on breach of a condition may be limited where the breach did not cause or contribute to the loss. The application of this provision depends on the specific circumstances.
 - This is a consumer-friendly provision unique to Australian law
 
 ## Example in Hail Claims
@@ -30,6 +30,6 @@ If your policy requires you to "maintain your roof in good repair" and hail dama
 - The insurer may argue the condition precedent was breached
 - However, under Section 54, if the hail would have caused the same damage regardless of the roof's condition, the insurer may still need to pay
 
-## Rebuild Relief's Advice
+## Rebuild Relief Tip
 
 We navigate condition precedent issues carefully, using the protections in the Insurance Contracts Act to ensure valid claims are not denied on technicalities.

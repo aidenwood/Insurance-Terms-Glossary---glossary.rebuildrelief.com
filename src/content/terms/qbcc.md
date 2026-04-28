@@ -34,4 +34,4 @@ When storm or hail damage repairs are carried out on a Queensland property, the 
 
 ## How Rebuild Relief Helps
 
-We ensure that all repair contractors engaged through the claims process hold valid QBCC licences and that completed work meets current building standards. This protects homeowners from substandard repairs and ensures insurers cannot later dispute the quality of work performed.
+We work to verify that all repair contractors engaged through the claims process hold valid QBCC licences and that completed work meets current building standards. This protects homeowners from substandard repairs and helps protect homeowners from insurers later disputing the quality of work performed.

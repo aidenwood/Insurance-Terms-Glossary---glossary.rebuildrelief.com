@@ -36,4 +36,4 @@ Your policy is the foundation of any claim. Before lodging a hail damage claim, 
 
 ## Rebuild Relief and Your Policy
 
-As part of our claims management service, we review your policy in detail to identify the strongest basis for your claim and anticipate any issues the insurer might raise.
+As part of our claims management service, we review your policy in detail to understand your coverage, identify relevant policy provisions, and anticipate potential issues that may arise during the claims process.

@@ -38,6 +38,6 @@ After a severe hailstorm, contents damage can occur from:
 - Make a detailed list of all damaged items with estimated values
 - Don't throw anything away until the insurer has assessed it
 
-## Rebuild Relief's Advice
+## Rebuild Relief Tip
 
-When managing hail damage claims, we ensure that internal damage caused by water ingress is fully documented and included in the building claim scope.
+When managing hail damage claims, we work to have internal damage caused by water ingress fully documented and included in the building claim scope.

@@ -34,7 +34,7 @@ After a hailstorm, liability risks can include:
 
 ## Your Duty
 
-You have a duty of care to make your property safe after a storm. This includes:
+Property owners generally have a duty of care to take reasonable steps to make their property safe after a storm. This includes:
 - Securing loose materials
 - Warning visitors of hazards
 - Arranging emergency repairs promptly

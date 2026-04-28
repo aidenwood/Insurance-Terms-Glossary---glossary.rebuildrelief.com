@@ -11,7 +11,7 @@ A **duty of care** is the legal obligation to take reasonable steps to avoid cau
 
 ## Property Owner's Duty of Care
 
-As a property owner, you must:
+As a property owner, you generally have a duty of care which includes obligations such as:
 - Maintain your property in a safe condition
 - Address known hazards promptly
 - Warn visitors of potential dangers

@@ -11,7 +11,7 @@ relatedTerms: ["liability", "bodily-injury", "duty-of-care", "negligence", "land
 
 ## Public Liability in Home Insurance
 
-Most home insurance policies include public liability cover of $10-20 million. This covers:
+Many home insurance policies include public liability cover, often in the range of $10-30 million, though the amount varies between products. This covers:
 
 - Visitors injured on your property
 - Damage to neighbours' property from your property

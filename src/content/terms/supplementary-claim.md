@@ -35,7 +35,7 @@ Hail damage supplementary claims are common because:
 
 ## Important Notes
 
-- No additional excess applies for supplementary claims (same event)
+- Generally, no additional excess applies for supplementary claims relating to the same event, though this depends on your specific policy terms
 - Time limits may apply — lodge supplementary claims promptly
 - Document the new damage thoroughly
 

@@ -41,7 +41,7 @@ If you believe your insurer has breached utmost good faith, you can:
 
 1. Lodge an internal dispute resolution (IDR) complaint with the insurer
 2. Escalate to the Australian Financial Complaints Authority (AFCA)
-3. AFCA can order remedies including claim payment, compensation, and interest
+3. AFCA can make determinations that may include claim payment, compensation, and interest
 
 ## How Rebuild Relief Helps
 

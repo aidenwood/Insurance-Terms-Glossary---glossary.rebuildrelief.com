@@ -30,7 +30,7 @@ relatedTerms: ["body-corporate", "strata-insurance", "home-building-insurance", 
 
 Insurance for strata title properties involves multiple layers:
 
-- **Body corporate building insurance**: Covers the building structure and common property. The body corporate must insure for full replacement value
+- **Body corporate building insurance**: Covers the building structure and common property. The body corporate is generally required to insure the building for full replacement value under Queensland body corporate legislation
 - **Lot owner contents insurance**: Each owner arranges their own cover for personal belongings, fixtures, and improvements within their lot
 - **Lot owner building insurance (optional)**: Some lot owners take additional cover for improvements or renovations not captured in the body corporate policy
 
@@ -45,4 +45,4 @@ After a hail or storm event affecting a strata property:
 
 ## How Rebuild Relief Helps
 
-We understand the intersection of strata title law and insurance claims in Queensland. We assist body corporate committees with lodging and managing building insurance claims, coordinate between multiple lot owners and their individual insurers, and ensure that repair scopes correctly distinguish between common property and lot owner responsibility.
+We understand how strata title arrangements interact with insurance claims in Queensland. We assist body corporate committees with lodging and managing building insurance claims, coordinate between multiple lot owners and their individual insurers, and ensure that repair scopes correctly distinguish between common property and lot owner responsibility.

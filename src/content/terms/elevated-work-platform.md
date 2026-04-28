@@ -41,4 +41,4 @@ Insurers sometimes dispute EWP costs, arguing:
 
 ## Rebuild Relief's Position
 
-Safe access is non-negotiable. We ensure EWP costs are properly included in repair scopes and challenge any insurer attempts to reduce them below safe work requirements.
+Safe access is non-negotiable. We work to have EWP costs properly included in repair scopes and challenge any insurer attempts to reduce them below safe work requirements.

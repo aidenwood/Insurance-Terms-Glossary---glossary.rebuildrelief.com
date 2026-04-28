@@ -7,12 +7,12 @@ letter: "U"
 relatedTerms: ["sum-insured", "rebuild-cost", "average-clause", "premium", "building-insurance"]
 ---
 
-**Underinsurance** occurs when your sum insured is less than the actual cost to rebuild your property or replace your contents. It is one of the most significant risks for Australian homeowners.
+**Underinsurance** occurs when your sum insured is less than the actual cost to rebuild your property or replace your contents. It is widely considered one of the most significant risks facing Australian homeowners.
 
 ## The Scale of Underinsurance
 
-- Studies suggest up to 80% of Australian homes may be underinsured
-- The average gap is estimated at 40% below the true rebuild cost
+- Industry estimates suggest up to 80% of Australian homes may be underinsured
+- Some estimates suggest the average gap may be around 40% below the true rebuild cost
 - Rising construction costs have worsened the problem
 
 ## How Underinsurance Affects Claims
@@ -37,12 +37,14 @@ The payout is reduced proportionally:
 
 ## Preventing Underinsurance
 
-- Use a rebuild cost calculator annually
-- Consider engaging a quantity surveyor every few years
-- Update your sum insured after renovations
-- Account for Queensland-specific construction costs
-- Factor in building code compliance costs
+Steps that may help reduce the risk of underinsurance include:
 
-## Rebuild Relief's Warning
+- Using a rebuild cost calculator annually
+- Considering engaging a quantity surveyor every few years
+- Updating your sum insured after renovations
+- Accounting for Queensland-specific construction costs
+- Factoring in building code compliance costs
 
-We see underinsurance regularly in our claims management work. Even a perfectly managed hail damage claim cannot overcome an inadequate sum insured. Review your cover now — don't wait for the next storm.
+## Rebuild Relief Tip
+
+We see underinsurance regularly in our claims management work. Even a perfectly managed hail damage claim cannot overcome an inadequate sum insured. Policyholders may wish to review their cover regularly to help ensure adequate protection.

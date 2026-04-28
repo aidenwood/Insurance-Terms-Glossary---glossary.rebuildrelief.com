@@ -27,7 +27,7 @@ After a hailstorm, bodily injury risks increase:
 
 ## Your Liability
 
-As a property owner, you have a duty of care to:
+As a property owner, you generally have a duty of care which may include steps such as:
 - Warn visitors about hazards
 - Secure damaged areas
 - Arrange prompt temporary repairs

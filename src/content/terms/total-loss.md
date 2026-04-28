@@ -7,7 +7,7 @@ letter: "T"
 relatedTerms: ["sum-insured", "rebuild-cost", "underinsurance", "cash-settlement", "claim"]
 ---
 
-A **total loss** occurs when a property is so severely damaged that repair is either impossible or not economically viable. In this case, the insurer pays the sum insured for a complete rebuild or replacement.
+A **total loss** occurs when a property is so severely damaged that repair is either impossible or not economically viable. In this case, the insurer generally pays up to the sum insured for a complete rebuild or replacement, subject to policy terms.
 
 ## When Total Loss Is Declared
 
@@ -27,8 +27,8 @@ While hail damage rarely results in a total loss for a building, it can happen w
 ## Total Loss Process
 
 1. Insurer declares the property a total loss
-2. Sum insured amount is paid (minus excess)
-3. Policyholder can choose to rebuild or take the cash settlement
+2. The sum insured amount is typically paid (minus excess and any applicable adjustments)
+3. Depending on policy terms, the policyholder may be able to choose to rebuild or take a cash settlement
 4. Debris removal costs may be covered separately or within the sum insured
 
 ## Partial Loss vs Total Loss
@@ -37,6 +37,6 @@ Most hail damage claims are partial losses — specific components need repair o
 - Partial loss: Insurer pays for specific repairs
 - Total loss: Insurer pays the full sum insured
 
-## Rebuild Relief's Advice
+## Rebuild Relief Tip
 
-Ensure your sum insured reflects the true rebuild cost. If a total loss is declared and your sum insured is inadequate, you face a significant shortfall that no amount of claims management can recover.
+Policyholders may wish to regularly review their sum insured to help ensure it reflects current rebuild costs.

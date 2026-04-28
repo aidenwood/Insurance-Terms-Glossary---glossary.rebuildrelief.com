@@ -7,7 +7,7 @@ letter: "W"
 relatedTerms: ["exclusion", "betterment", "depreciation", "maintenance", "negligence"]
 ---
 
-**Wear and tear** refers to the gradual deterioration of property through normal use, aging, and exposure to the elements. It is universally excluded from insurance coverage.
+**Wear and tear** refers to the gradual deterioration of property through normal use, aging, and exposure to the elements. It is excluded from coverage under virtually all home insurance policies.
 
 ## Examples of Wear and Tear
 
@@ -44,8 +44,8 @@ When an insurer attributes damage to wear and tear:
 
 ## The Legal Position
 
-Under Section 54 of the Insurance Contracts Act, an insurer cannot refuse a claim just because the property had some pre-existing wear. The key question is: *did the insured event cause the damage being claimed?*
+Under Australian insurance law, an insurer generally cannot refuse a claim solely because the property had some pre-existing wear, provided the insured event was the proximate cause of the claimed damage.
 
 ## Rebuild Relief's Experience
 
-We frequently challenge inappropriate wear and tear deductions. Insurers sometimes attribute genuine hail damage to pre-existing wear — our expertise helps distinguish between the two.
+We frequently raise concerns about wear and tear deductions and work with qualified assessors to help distinguish between genuine hail damage and pre-existing wear.

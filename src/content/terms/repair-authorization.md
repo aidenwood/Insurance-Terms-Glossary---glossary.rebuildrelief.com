@@ -35,8 +35,8 @@ Delays in repair authorization can cause:
 
 ## Insurer Obligations
 
-Under the General Insurance Code of Practice, insurers must make claim decisions within defined timeframes and keep policyholders informed of progress. Unreasonable delays in authorising repairs may constitute a breach of the Code.
+Under the General Insurance Code of Practice, insurers commit to making claim decisions within defined timeframes and keep policyholders informed of progress. Unreasonable delays in authorising repairs may constitute a breach of the Code.
 
 ## How Rebuild Relief Expedites Authorization
 
-We ensure scopes are comprehensive and accurately costed from the outset, reducing back-and-forth with insurers. When delays occur, we escalate through the appropriate channels to get authorization issued promptly and repairs underway.
+We work to make scopes comprehensive and accurately costed from the outset, reducing back-and-forth with insurers. When delays occur, we escalate through the appropriate channels to get authorization issued promptly and repairs underway.

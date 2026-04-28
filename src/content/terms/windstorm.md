@@ -40,4 +40,4 @@ Severe thunderstorms in Queensland often produce both damaging hail and strong w
 
 ## Rebuild Relief's Approach
 
-We assess all storm damage holistically, ensuring both wind and hail damage components are captured in the claim scope for the best outcome.
+We assess all storm damage holistically, ensuring both wind and hail damage components are captured in the claim scope.

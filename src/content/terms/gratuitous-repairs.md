@@ -33,4 +33,4 @@ relatedTerms: ["scope-of-works", "dispute-resolution", "cash-settlement", "claim
 
 ## Rebuild Relief's Approach
 
-While we always advocate for full policy entitlements first, we recognise when negotiating gratuitous repairs can achieve a better practical outcome for the homeowner than a protracted dispute.
+While we always advocate for what we believe is a fair and complete assessment of the claim first, we recognise when negotiating gratuitous repairs can achieve a better practical outcome for the homeowner than a protracted dispute.

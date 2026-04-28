@@ -19,9 +19,9 @@ relatedTerms: ["depreciation", "indemnity", "wear-and-tear", "sum-insured", "cas
 
 This is one of the most contentious issues in hail damage claims. For example, if hail damages a 15-year-old Colorbond roof, the insurer might argue they should only pay a proportion of the replacement cost because a new roof has a longer lifespan than the remaining life of the old one.
 
-## Your Rights
+## Key Protections
 
-Under Australian insurance law, insurers must restore your property to its pre-loss condition. Betterment deductions must be reasonable and clearly justified. Many betterment deductions can be challenged, especially when:
+Under Australian insurance law, the general principle is that insurers should restore your property to its pre-loss condition, though the specifics depend on your policy type and wording. Betterment deductions are generally expected to be reasonable and clearly justified. Many betterment deductions may be open to review, especially when:
 
 - The original material is no longer manufactured
 - Building codes require the upgrade
@@ -29,4 +29,4 @@ Under Australian insurance law, insurers must restore your property to its pre-l
 
 ## How Rebuild Relief Fights Betterment
 
-We regularly challenge unfair betterment deductions, ensuring policyholders receive the full cost of necessary repairs without being penalised for normal wear and tear.
+We regularly review betterment deductions and advocate for policyholders to receive fair repair costs that are not disproportionately reduced for normal wear and tear.

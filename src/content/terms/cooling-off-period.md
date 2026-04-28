@@ -19,7 +19,7 @@ A **cooling-off period** is a legally mandated timeframe after purchasing a new 
 
 1. Contact your insurer in writing within the cooling-off period
 2. Request cancellation and refund
-3. The insurer must refund your full premium
+3. The insurer is generally required to refund your full premium if no claim has been made during the cooling-off period
 4. No cancellation fees apply
 
 ## Exceptions

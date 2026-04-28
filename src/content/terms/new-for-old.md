@@ -35,6 +35,6 @@ relatedTerms: ["replacement-value", "indemnity", "depreciation", "betterment", "
 
 New for old cover is particularly valuable for hail damage claims because roofing materials, gutters, and external components are expensive. The difference between new for old and indemnity can be significant for older properties.
 
-## Rebuild Relief's Advice
+## Rebuild Relief Tip
 
-Check whether your policy provides new for old or indemnity cover BEFORE you need to claim. This single feature can make a difference of thousands of dollars on a major hail damage claim.
+It can be useful to understand whether your policy provides new for old or indemnity cover, as this can significantly affect claim outcomes. This single feature can make a difference of thousands of dollars on a major hail damage claim.

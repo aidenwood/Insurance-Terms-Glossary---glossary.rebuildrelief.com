@@ -31,7 +31,7 @@ A comprehensive reinstatement value calculation accounts for:
 
 ## Why It Matters for Hail and Storm Claims
 
-Getting the reinstatement value right is the foundation of a fair claim outcome. Insurers frequently underestimate reinstatement value by:
+Getting the reinstatement value right is the foundation of a fair claim outcome. In our experience, reinstatement values can sometimes be underestimated when insurers:
 
 - Using outdated cost guides that do not reflect current material and labour prices
 - Excluding professional fees or compliance upgrades
@@ -42,4 +42,4 @@ In Queensland, where construction costs have risen significantly in recent years
 
 ## How Rebuild Relief Helps
 
-We engage independent quantity surveyors and building consultants to establish the accurate reinstatement value for your property. By presenting a fully costed scope of works backed by current market rates, we ensure insurers cannot underpay your claim based on generic or outdated estimates.
+We engage independent quantity surveyors and building consultants to establish the accurate reinstatement value for your property. By presenting a fully costed scope of works backed by current market rates, we work to ensure your claim is supported by accurate, current costings rather than generic or outdated estimates.

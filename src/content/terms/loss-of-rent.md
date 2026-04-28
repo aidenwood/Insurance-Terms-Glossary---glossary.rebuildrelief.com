@@ -41,4 +41,4 @@ During this period, loss of rent cover protects the landlord's cash flow.
 
 ## Rebuild Relief's Approach
 
-We ensure loss of rent claims run parallel to the repair claim, minimising the landlord's financial exposure and pushing for timely repair completion.
+We work to keep loss of rent claims running parallel to the repair claim, minimising the landlord's financial exposure and pushing for timely repair completion.

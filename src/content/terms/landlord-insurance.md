@@ -29,7 +29,7 @@ For landlord-insured properties affected by hail:
 
 ## Key Considerations
 
-- Ensure your sum insured is adequate for current building costs
+- Homeowners may wish to check whether their sum insured reflects current building costs
 - Check loss of rent limits (often capped at 52 weeks)
 - Understand the excess structure
 - Notify your property manager of the claim

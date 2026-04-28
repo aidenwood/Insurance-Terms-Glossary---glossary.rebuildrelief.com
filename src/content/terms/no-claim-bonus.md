@@ -33,8 +33,8 @@ When deciding whether to claim for hail damage, consider:
 
 ## When to Claim Despite NCB Impact
 
-For significant hail damage (roof replacement, extensive repairs), the claim amount will far exceed any premium increase. Do not let NCB concerns prevent you from claiming legitimately.
+For significant hail damage (roof replacement, extensive repairs), the claim amount will far exceed any premium increase. For significant hail damage, the claim amount may far exceed any potential premium impact.
 
 ## Rebuild Relief's Perspective
 
-We always help homeowners weigh the financial implications, but for major hail damage claims worth $10,000+, the benefit of claiming almost always outweighs the premium impact.
+We help homeowners understand the claims process, but for major hail damage claims worth $10,000+, in many cases, the value of a significant hail damage claim may outweigh potential premium impacts, though individual circumstances vary.

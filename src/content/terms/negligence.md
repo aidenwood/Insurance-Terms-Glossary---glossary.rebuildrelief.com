@@ -32,7 +32,7 @@ An insurer might allege negligence if:
 ## Options When Negligence Is Alleged
 
 If the insurer alleges negligence:
-1. Request specific details of the alleged negligence
-2. Provide evidence of maintenance (receipts, photos, inspections)
-3. Demonstrate the damage would have occurred regardless of maintenance
-4. Challenge through dispute resolution if necessary
+1. Seeking clarification on the specific allegations
+2. Gathering any available maintenance records
+3. Considering whether the damage may have occurred regardless of the alleged negligence
+4. Exploring dispute resolution options or seeking professional advice

@@ -32,7 +32,9 @@ Subrogation is less common in hail claims since there is no third party to blame
 - A manufacturer's defective roofing product failed under normal hail impact
 - A body corporate's failure to maintain common property worsened the damage
 
-## Your Obligations
+## Common Policy Conditions Regarding Subrogation
+
+Most policies include conditions such as:
 
 - Do not settle with any third party without your insurer's consent
 - Cooperate with your insurer's subrogation efforts

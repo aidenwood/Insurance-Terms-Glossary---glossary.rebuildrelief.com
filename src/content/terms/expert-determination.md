@@ -41,4 +41,4 @@ In Queensland, where large-scale hail events generate thousands of claims, exper
 
 ## How Rebuild Relief Helps
 
-Rebuild Relief prepares comprehensive submissions for expert determination proceedings, including independent damage assessments, quantity surveyor reports, and photographic evidence. We ensure your case is presented with the technical rigour needed to achieve a fair and accurate determination.
+Rebuild Relief prepares comprehensive submissions for expert determination proceedings, including independent damage assessments, quantity surveyor reports, and photographic evidence. We aim to present your case with the technical rigour needed to achieve a fair and accurate determination.

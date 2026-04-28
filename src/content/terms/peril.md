@@ -25,12 +25,12 @@ A **peril** is a specific risk or event that can cause loss or damage. Insurance
 - **Named perils**: Only covers the specific perils listed in the policy
 - **All risks/comprehensive**: Covers all perils EXCEPT those specifically excluded
 
-Most Australian home insurance policies are comprehensive (all risks) policies.
+Many Australian home insurance policies offer comprehensive (all risks) cover, though the extent of coverage varies between products.
 
 ## Hail as an Insured Peril
 
 Hail is typically covered under the "storm" peril in Australian home insurance. Key points:
-- Hail damage is almost universally covered
+- Hail damage is typically covered under most standard home insurance policies, but coverage varies between insurers and products
 - Some policies have sub-limits or additional excesses for storm/hail
 - Cosmetic damage from hail may be excluded
 - The definition of "storm" varies between policies

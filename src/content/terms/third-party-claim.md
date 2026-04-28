@@ -30,8 +30,8 @@ The typical process for a third party property damage claim in Australia follows
 
 ## How It Relates to Hail and Storm Damage Claims
 
-After severe storms, third party claims may arise when a neighbour's unsecured property (such as trampolines, shade sails, or poorly maintained trees) damages your home. Establishing negligence -- that the third party failed to take reasonable steps to prevent the damage -- is the key legal hurdle.
+After severe storms, third party claims may arise when a neighbour's unsecured property (such as trampolines, shade sails, or poorly maintained trees) damages your home. A key consideration in these claims is typically whether the third party may have been negligent in failing to take reasonable steps to prevent the damage.
 
 ## How Rebuild Relief Helps
 
-Rebuild Relief identifies potential third party liability where applicable, gathers the necessary evidence, and manages communications with the responsible party and their insurer. We ensure you are not left out of pocket for damage someone else caused.
+Rebuild Relief identifies potential third party liability where applicable, gathers the necessary evidence, and manages communications with the responsible party and their insurer. We work to help you recover costs for damage caused by another party.

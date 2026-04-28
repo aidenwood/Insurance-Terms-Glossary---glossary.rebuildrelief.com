@@ -54,4 +54,4 @@ A proper roof assessment requires:
 
 ## Rebuild Relief's Roof Expertise
 
-Roof damage is our bread and butter. We work with specialist roofers to ensure every impact, crack, and vulnerability is documented and included in your claim scope.
+Roof damage is our bread and butter. We work with specialist roofers to thoroughly document impacts, cracks, and vulnerabilities for inclusion in your claim scope.

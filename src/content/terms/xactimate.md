@@ -41,4 +41,4 @@ For hail damage claims, Xactimate is used to estimate:
 
 ## Rebuild Relief's Xactimate Knowledge
 
-We understand how Xactimate estimates are built and can identify where they fall short. If an insurer's Xactimate estimate is below the actual cost of repairs, we can challenge specific line items and rates.
+We understand how Xactimate estimates are built and can identify potential gaps. If an insurer's Xactimate estimate appears to fall below the actual cost of repairs, we can raise concerns about specific line items and rates.

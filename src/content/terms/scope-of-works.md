@@ -45,4 +45,4 @@ A comprehensive hail damage scope should include:
 
 ## Rebuild Relief's Scope Review
 
-We review every scope of works line by line, challenging omissions and inadequate rates. Our building knowledge ensures nothing is missed and the repair cost reflects current market conditions.
+We review every scope of works line by line, challenging omissions and inadequate rates. Our building knowledge helps identify gaps and the repair cost reflects current market conditions.

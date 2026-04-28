@@ -7,7 +7,7 @@ letter: "E"
 relatedTerms: ["claim", "temporary-repairs", "mitigation", "damage-assessment", "scope-of-works"]
 ---
 
-**Emergency repairs** (also called *urgent* or *temporary repairs*) are immediate actions taken to prevent further damage to your property after an insured event. Most insurers authorise these without prior approval.
+**Emergency repairs** (also called *urgent* or *temporary repairs*) are immediate actions taken to prevent further damage to your property after an insured event. Many insurers authorise reasonable emergency repairs without prior approval, but check your policy for specific requirements.
 
 ## What Qualifies as Emergency Repairs
 

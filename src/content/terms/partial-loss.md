@@ -47,4 +47,4 @@ There is no fixed rule in Australian insurance for when a partial loss becomes a
 
 ## How Rebuild Relief Helps
 
-We ensure that partial loss claims capture the full extent of damage, including consequential and hidden damage that initial assessments often miss. By commissioning thorough independent inspections and detailed scoping reports, we maximise the repair scope and settlement value for every claim.
+We work to have partial loss claims capture the full extent of damage, including consequential and hidden damage that initial assessments often miss. By commissioning thorough independent inspections and detailed scoping reports, we work so that the repair scope and settlement value accurately reflect the full extent of damage.

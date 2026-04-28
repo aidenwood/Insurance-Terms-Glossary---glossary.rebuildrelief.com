@@ -20,9 +20,9 @@ relatedTerms: ["emergency-repairs", "mitigation", "claim", "damage-assessment", 
 
 ## Insurance Coverage for Temporary Repairs
 
-- Reasonable temporary repair costs are covered as part of the claim
-- No separate excess applies
-- The insurer expects you to mitigate further damage
+- Reasonable temporary repair costs are generally covered as part of the claim under most home insurance policies
+- Typically, no separate excess applies for temporary repairs
+- Most insurers expect policyholders to take reasonable steps to mitigate further damage
 - Costs are typically reimbursed rather than pre-approved
 
 ## Important Guidelines
@@ -35,8 +35,8 @@ relatedTerms: ["emergency-repairs", "mitigation", "claim", "damage-assessment", 
 
 ## Professional Tarping Services
 
-After hailstorms, professional tarping services are in high demand. Costs range from $500-$3,000+ depending on roof size and damage extent. These costs are claimable.
+After hailstorms, professional tarping services are in high demand. Costs range from $500-$3,000+ depending on roof size and damage extent. These costs are generally claimable as part of your insurance claim.
 
 ## Rebuild Relief's Coordination
 
-We coordinate temporary repairs as part of our emergency response, ensuring your property is protected while we manage the claims process. We also ensure the tarping contractor documents the damage they observe.
+We coordinate temporary repairs as part of our emergency response, working to protect your property while we manage the claims process. We also ensure the tarping contractor documents the damage they observe.

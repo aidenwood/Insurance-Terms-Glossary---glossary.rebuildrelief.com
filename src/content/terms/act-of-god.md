@@ -17,8 +17,8 @@ An **Act of God** (also called a *force majeure* event) refers to natural disast
 
 ## How It Affects Your Claim
 
-Most home and contents insurance policies in Australia cover damage caused by Acts of God, though specific exclusions may apply. After major hail events in Queensland, insurers typically classify the damage under storm or hail cover rather than using the Act of God terminology.
+Many home and contents insurance policies in Australia cover damage caused by Acts of God, though coverage varies between policies and specific exclusions may apply, though specific exclusions may apply. After major hail events in Queensland, insurers typically classify the damage under storm or hail cover rather than using the Act of God terminology.
 
 ## What Rebuild Relief Does
 
-We help homeowners navigate claims following severe weather events, ensuring your insurer properly assesses all storm and hail damage to your property.
+We help homeowners navigate claims following severe weather events, helping to make sure your insurer thoroughly assesses storm and hail damage to your property.

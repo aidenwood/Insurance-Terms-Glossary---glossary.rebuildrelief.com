@@ -49,4 +49,4 @@ Review annually considering:
 
 ## Rebuild Relief's Strong Recommendation
 
-Underinsurance is one of the biggest risks we see. Use a rebuild cost calculator or engage a quantity surveyor to ensure your sum insured is adequate. The premium saving from a lower sum insured is not worth the risk.
+Underinsurance is a common issue we encounter. Tools such as rebuild cost calculators and quantity surveyor assessments can help estimate an appropriate sum insured. Consider whether any premium savings from a lower sum insured are worth the potential shortfall in the event of a claim.

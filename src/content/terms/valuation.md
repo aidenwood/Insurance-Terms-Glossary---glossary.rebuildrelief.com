@@ -40,4 +40,4 @@ The valuation method used directly affects your payout:
 
 ## Rebuild Relief's Approach
 
-We ensure the correct valuation methodology is applied to your claim and challenge any attempt to use an unfavourable method that contradicts your policy terms.
+We review the valuation methodology applied to your claim and advocate for the method that aligns with your policy terms.

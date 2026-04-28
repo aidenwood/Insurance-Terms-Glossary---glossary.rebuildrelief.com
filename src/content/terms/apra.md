@@ -22,14 +22,14 @@ APRA regulates general insurers by:
 
 | APRA Function | Benefit to Policyholders |
 |---|---|
-| Capital adequacy standards | Your insurer has funds to pay your claim |
+| Capital adequacy standards | APRA's capital requirements are designed to help ensure your insurer maintains adequate funds to pay claims |
 | Catastrophe modelling requirements | Insurers plan for large-scale storm events |
 | Financial condition reporting | Early warning if an insurer is in financial difficulty |
 | Enforcement powers | APRA can intervene before an insurer becomes insolvent |
 
 ## APRA and Natural Disaster Claims in Queensland
 
-After major Queensland weather events -- such as the 2022 south-east QLD floods or severe hail seasons -- APRA monitors insurer capacity closely. When claim volumes surge, APRA ensures insurers maintain adequate reserves and do not cut corners on valid claims to protect their balance sheets.
+After major Queensland weather events -- such as the 2022 south-east QLD floods or severe hail seasons -- APRA monitors insurer capacity closely. When claim volumes surge, APRA monitors insurer capacity closely to help ensure they maintain adequate reserves.
 
 ## APRA vs ASIC
 
@@ -37,4 +37,4 @@ While APRA oversees insurer financial stability, ASIC (Australian Securities and
 
 ## How Rebuild Relief Helps
 
-Understanding the regulatory framework gives our clients confidence. We know your insurer is regulated to remain solvent and capable of paying claims. If an insurer is acting outside regulatory expectations -- such as unreasonably delaying or denying valid storm damage claims -- we help escalate through the appropriate channels.
+Understanding the regulatory framework gives our clients confidence. We know your insurer is regulated to remain solvent and capable of paying claims. If you believe your insurer is unreasonably delaying or denying your storm damage claim, we can help you understand your escalation options, including internal dispute resolution and AFCA.

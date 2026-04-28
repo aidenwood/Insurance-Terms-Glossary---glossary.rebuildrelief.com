@@ -44,4 +44,4 @@ If your claim is denied, options that may be available include:
 
 ## Rebuild Relief's Response to Wrongful Denials
 
-We respond to claim denials by preparing detailed submissions supported by evidence and policy-based reasoning. Our experience with insurer denial patterns means we know how to effectively counter the most common reasons used to reject hail damage claims.
+We respond to claim denials by preparing detailed submissions supported by evidence and policy-based reasoning. Our experience with insurer denial patterns helps us respond to the most common reasons used to reject hail damage claims.

@@ -33,7 +33,7 @@ Queensland has experienced several declared catastrophe hail events, including m
 - Claims may be fast-tracked for urgent cases
 - Temporary repair authorisations are often streamlined
 - However, the sheer volume can also cause delays
-- Insurer-appointed assessors may be less thorough due to time pressure
+- The high volume of claims during catastrophe events can put pressure on assessment timelines, which may affect the thoroughness of individual assessments
 
 ## How Rebuild Relief Responds
 

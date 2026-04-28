@@ -7,7 +7,7 @@ letter: "A"
 relatedTerms: ["sum-insured", "replacement-value", "indemnity", "valuation"]
 ---
 
-**Agreed value** is a type of insurance coverage where the insurer and policyholder agree on the value of the insured property at the time the policy is taken out. In the event of a total loss, this agreed amount is paid without further valuation.
+**Agreed value** is a type of insurance coverage where the insurer and policyholder agree on the value of the insured property at the time the policy is taken out. In the event of a total loss, this agreed amount is generally paid without further valuation, subject to the policy terms and conditions.
 
 ## How Agreed Value Works
 
@@ -15,7 +15,7 @@ relatedTerms: ["sum-insured", "replacement-value", "indemnity", "valuation"]
 2. Both parties agree on the value
 3. The agreed amount is recorded in the policy schedule
 4. In a total loss, the insurer pays the agreed value (minus excess)
-5. No depreciation or further valuation disputes
+5. Depreciation is typically not applied, and valuation disputes are less common compared to sum insured policies
 
 ## Agreed Value vs Sum Insured
 

@@ -26,7 +26,7 @@ While uncommon for buildings, property write-offs can occur when:
 ## What Happens After a Write-Off
 
 1. The insurer declares the property a total loss
-2. You receive the sum insured (minus excess)
+2. You typically receive up to the sum insured (minus excess and any applicable adjustments)
 3. The insurer may take ownership of the damaged property (salvage)
 4. Alternatively, you may keep the property at a reduced payout
 

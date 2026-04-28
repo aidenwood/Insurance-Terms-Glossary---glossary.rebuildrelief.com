@@ -45,5 +45,5 @@ Common hail damage disputes escalated to AFCA:
 
 - AFCA is free for consumers
 - Time limits apply for lodging complaints
-- AFCA decisions are binding on the insurer
-- You can still go to court if you disagree with AFCA's decision
+- AFCA decisions are generally binding on the insurer if the complainant accepts the determination
+- If you do not accept an AFCA determination, you may still have the option to pursue the matter through the courts. Consider seeking legal advice before taking this step.

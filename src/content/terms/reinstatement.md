@@ -11,7 +11,7 @@ relatedTerms: ["indemnity", "betterment", "scope-of-works", "building-code-compl
 
 ## Reinstatement vs Betterment
 
-- **Reinstatement**: Restore to pre-loss condition (the insurer's obligation)
+- **Reinstatement**: Restore to pre-loss condition (typically the basis of the insurer's liability under the policy)
 - **Betterment**: Improve beyond pre-loss condition (may not be covered)
 
 ## Reinstatement in Practice
@@ -39,4 +39,4 @@ Reinstatement should result in:
 
 ## Rebuild Relief's Standard
 
-We ensure reinstatement work meets the proper standard — not a cheaper approximation. If the insurer's proposed repairs would leave your property worse than before the hailstorm, we challenge the scope until it achieves true reinstatement.
+We review reinstatement work to check it meets the proper standard. If the insurer's proposed repairs would leave your property worse than before the hailstorm, we challenge the scope and advocate for true reinstatement.

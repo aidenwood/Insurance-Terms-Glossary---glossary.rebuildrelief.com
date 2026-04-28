@@ -7,11 +7,11 @@ letter: "M"
 relatedTerms: ["emergency-repairs", "claim", "duty-of-care", "damage-assessment"]
 ---
 
-**Mitigation** is your obligation as a policyholder to take reasonable steps to prevent or minimise further damage to your property after an insured event.
+**Mitigation** generally refers to the expectation under most insurance policies that policyholders take reasonable steps to prevent or minimise further damage to their property after an insured event.
 
 ## Your Duty to Mitigate
 
-After a hailstorm, you are expected to:
+After a hailstorm, steps that may help meet mitigation expectations include:
 
 - Cover exposed areas with tarps to prevent water ingress
 - Board up broken windows
@@ -36,7 +36,7 @@ Reasonable mitigation costs are typically covered as part of your claim. This in
 
 ## Failure to Mitigate
 
-If you fail to take reasonable steps to prevent further damage, the insurer may:
+If an insurer determines that reasonable mitigation steps were not taken, they may seek to:
 - Reduce your claim payout
 - Deny the additional damage portion of the claim
 - Argue that the secondary damage was avoidable

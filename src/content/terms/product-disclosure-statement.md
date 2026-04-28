@@ -7,7 +7,7 @@ letter: "P"
 relatedTerms: ["policy", "policy-schedule", "key-facts-sheet", "exclusion", "sum-insured"]
 ---
 
-The **Product Disclosure Statement (PDS)** is the comprehensive document that contains the full terms and conditions of your insurance policy. It is a legal requirement for all insurance products sold in Australia.
+The **Product Disclosure Statement (PDS)** is the comprehensive document that contains the full terms and conditions of your insurance policy. Under Australian financial services law, insurers are generally required to provide a PDS for insurance products.
 
 ## What the PDS Contains
 
@@ -41,7 +41,7 @@ Key sections to review before storm season:
 
 ## PDS Updates
 
-Insurers can update their PDS. The version that applies to your claim is the one in effect at the time of your policy purchase or most recent renewal.
+Insurers can update their PDS. Generally, the PDS version that applies to your claim is the one that was current when you purchased or last renewed your policy. Check with your insurer if you are unsure which version applies.
 
 ## Rebuild Relief's Approach
 

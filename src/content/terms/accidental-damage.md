@@ -28,4 +28,4 @@ Some policies include accidental damage as standard; others offer it as an optio
 
 ## How Rebuild Relief Helps
 
-Rebuild Relief reviews your policy to confirm whether accidental damage cover applies and ensures any secondary damage caused during storm repairs is properly documented and included in your claim. We advocate on your behalf so nothing is overlooked or unfairly excluded by the insurer.
+Rebuild Relief reviews your policy to confirm whether accidental damage cover applies and ensures any secondary damage caused during storm repairs is properly documented and included in your claim. We advocate on your behalf to help ensure damage is thoroughly documented and to raise concerns if exclusions appear to be applied inappropriately.

@@ -7,7 +7,7 @@ letter: "R"
 relatedTerms: ["indemnity", "new-for-old", "depreciation", "betterment", "sum-insured"]
 ---
 
-**Replacement value** is the cost to replace a damaged item with a new one of similar kind and quality, without deducting for age, wear, or depreciation. It is the most favourable valuation basis for policyholders.
+**Replacement value** is the cost to replace a damaged item with a new one of similar kind and quality, without deducting for age, wear, or depreciation. It generally provides the highest payout compared to other valuation methods, though it typically comes with a higher premium.
 
 ## Replacement Value vs Other Valuations
 
@@ -28,7 +28,7 @@ relatedTerms: ["indemnity", "new-for-old", "depreciation", "betterment", "sum-in
 
 When claiming on a replacement value basis:
 - The insurer pays the cost of the nearest equivalent new item
-- You cannot upgrade to a superior product (that would be betterment)
+- Upgrading to a superior product may be considered betterment and may not be covered, unless the original product is unavailable or building code compliance requires it
 - If the exact product is unavailable, the nearest equivalent is used
 - You may need to actually replace the item to receive full payment
 

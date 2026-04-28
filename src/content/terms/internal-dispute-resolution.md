@@ -12,9 +12,9 @@ relatedTerms: ["dispute-resolution", "afca", "claim", "ombudsman"]
 ## How IDR Works
 
 1. **Lodge a complaint**: Contact your insurer's complaints team
-2. **Acknowledgement**: The insurer must acknowledge within 1 business day
+2. **Acknowledgement**: Under the General Insurance Code of Practice, insurers are expected to acknowledge complaints promptly (generally within 1 business day)
 3. **Investigation**: A different person from the original decision-maker reviews
-4. **Response**: The insurer must provide a written response within 30 calendar days
+4. **Response**: Insurers are expected to provide a written response within 30 calendar days
 5. **Outcome**: Accept, partially accept, or deny the complaint
 
 ## What to Include in Your IDR Complaint
@@ -29,7 +29,7 @@ relatedTerms: ["dispute-resolution", "afca", "claim", "ombudsman"]
 
 - Put everything in writing
 - Be specific about what you want resolved
-- Reference policy wording and legislation where relevant
+- Include relevant details from your policy wording where applicable
 - Keep copies of all correspondence
 - Note dates and timeframes
 
@@ -42,4 +42,4 @@ After completing IDR, if unsatisfied:
 
 ## Rebuild Relief and IDR
 
-We manage the IDR process on your behalf, preparing compelling submissions that address the insurer's concerns and advocate for a fair outcome. Many disputes are resolved at this stage without needing to escalate further.
+We can assist with the IDR process, helping to prepare clear and well-documented submissions that present the claim and supporting evidence. Many disputes are resolved at this stage without needing to escalate further.

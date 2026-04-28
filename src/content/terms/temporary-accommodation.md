@@ -7,7 +7,7 @@ letter: "T"
 relatedTerms: ["additional-living-expenses", "claim", "loss-of-rent", "emergency-repairs"]
 ---
 
-**Temporary accommodation** is alternative housing provided or funded by your insurer when your home is uninhabitable due to an insured event. This falls under the Additional Living Expenses component of your policy.
+**Temporary accommodation** is alternative housing that may be provided or funded by your insurer, depending on your policy terms, when your home is uninhabitable due to an insured event. This falls under the Additional Living Expenses component of your policy.
 
 ## Types of Temporary Accommodation
 
@@ -16,7 +16,7 @@ relatedTerms: ["additional-living-expenses", "claim", "loss-of-rent", "emergency
 - Staying with family (some policies provide a daily allowance)
 - Temporary relocatable dwelling
 
-## What the Insurer Covers
+## What the Insurer May Cover
 
 - Rent or accommodation costs
 - Reasonable additional expenses (above normal living costs)
@@ -27,7 +27,7 @@ relatedTerms: ["additional-living-expenses", "claim", "loss-of-rent", "emergency
 
 - Usually limited by the policy (e.g., up to 12 months)
 - Or limited to the reasonable time needed to complete repairs
-- The insurer should provide a realistic repair timeline
+- Under the General Insurance Code of Practice, insurers are generally expected to provide a realistic repair timeline
 
 ## Temporary Accommodation After Hail Damage
 
@@ -39,4 +39,4 @@ Temporary accommodation may be needed when:
 
 ## Rebuild Relief Tip
 
-Get written confirmation of temporary accommodation approval and duration from your insurer. Keep all receipts and track additional costs carefully — these form part of your claim.
+It is generally a good idea to request written confirmation of temporary accommodation approval and duration from your insurer. Keeping receipts and tracking additional costs can help support your claim.

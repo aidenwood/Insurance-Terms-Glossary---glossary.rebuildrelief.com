@@ -46,10 +46,10 @@ A betterment deduction is not automatically justified. It should not apply when:
 - The upgrade is required by **current building codes**, not policyholder choice
 - The policy is a **new-for-old** or **replacement value** policy that explicitly excludes betterment
 
-## Your Rights Under Australian Law
+## Protections Under Australian Law
 
-The *Insurance Contracts Act 1984* requires insurers to act in utmost good faith. Betterment deductions must be reasonable, evidence-based, and proportionate. The insurer bears the burden of proving the property was in a deteriorated condition.
+The *Insurance Contracts Act 1984* requires insurers to act in utmost good faith. Betterment deductions must be reasonable, evidence-based, and proportionate. Generally, the insurer is expected to provide evidence to support any claim that the property was in a deteriorated condition prior to the loss.
 
 ## How Rebuild Relief Helps
 
-We challenge unfair betterment clause deductions by obtaining independent evidence of the property's pre-loss condition, engaging quantity surveyors to verify actual costs, and holding insurers to the terms of their own policy wording. Many betterment deductions are reduced or removed entirely when properly contested.
+We challenge unfair betterment clause deductions by obtaining independent evidence of the property's pre-loss condition, engaging quantity surveyors to verify actual costs, and holding insurers to the terms of their own policy wording. Betterment deductions can sometimes be reduced or removed when supported by appropriate evidence and properly reviewed.

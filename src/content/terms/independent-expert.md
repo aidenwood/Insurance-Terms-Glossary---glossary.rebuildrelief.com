@@ -40,4 +40,4 @@ Independent expert reports typically cost $1,000-$5,000+ depending on complexity
 
 ## Rebuild Relief and Independent Experts
 
-We have a network of trusted independent experts across Queensland. When an insurer's assessment falls short, we can engage independent expertise to support your claim.
+We have a network of trusted independent experts across Queensland. Where a policyholder disagrees with an insurer's assessment, we can help engage independent expertise to provide an alternative opinion.

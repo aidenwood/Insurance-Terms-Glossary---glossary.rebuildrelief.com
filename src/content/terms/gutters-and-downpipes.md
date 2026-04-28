@@ -33,4 +33,4 @@ relatedTerms: ["hail-damage", "roof-damage", "cosmetic-damage", "functional-dama
 
 ## Rebuild Relief's Experience
 
-Gutter and downpipe damage is often underestimated in initial assessments. We ensure every damaged section is documented and included in the repair scope.
+Gutter and downpipe damage is often underestimated in initial assessments. We work to have every damaged section documented and included in the repair scope.

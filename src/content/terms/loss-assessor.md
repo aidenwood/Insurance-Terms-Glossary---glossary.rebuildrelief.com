@@ -37,4 +37,4 @@ A **loss assessor** is a professional who works for the policyholder (not the in
 
 ## Rebuild Relief's Role
 
-Rebuild Relief functions similarly to a loss assessor for hail and storm damage claims, providing independent assessment and claims management services that put the homeowner's interests first.
+Rebuild Relief provides claims management services for hail and storm damage claims, advocating on behalf of homeowners throughout the claims process.

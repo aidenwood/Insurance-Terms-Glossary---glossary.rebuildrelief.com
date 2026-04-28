@@ -40,7 +40,7 @@ Older Queensland homes may contain asbestos materials. If hail damages asbestos-
 - Specialist asbestos removal is required
 - Costs are significantly higher than standard removal
 - Strict regulatory requirements apply
-- The insurer should cover these additional costs
+- These additional costs are typically covered under the claim, subject to policy terms
 
 ## Rebuild Relief Tip
 

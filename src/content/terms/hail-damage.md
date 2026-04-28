@@ -45,4 +45,4 @@ South East Queensland is one of Australia's highest-risk areas for severe hailst
 
 ## Rebuild Relief's Expertise
 
-Hail damage assessment and claims management is our speciality. We understand the full spectrum of hail damage — from obvious impacts to subtle damage that assessors commonly miss — and ensure your claim reflects the true extent of damage to your property.
+Hail damage assessment and claims management is our speciality. We understand the full spectrum of hail damage — from obvious impacts to subtle damage that assessors commonly miss — and advocate for your claim to reflect the damage we document.

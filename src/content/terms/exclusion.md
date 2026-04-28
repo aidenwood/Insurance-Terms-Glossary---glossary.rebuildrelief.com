@@ -28,11 +28,11 @@ An **exclusion** is something your insurance policy specifically does not cover.
 
 ## How Exclusions Are Applied
 
-Insurers must prove that an exclusion applies. If you dispute an exclusion:
+Generally, the onus is on the insurer to demonstrate that an exclusion applies to your claim. If you dispute an exclusion:
 1. Request the specific exclusion clause in writing
 2. Challenge whether the exclusion actually applies to your situation
 3. Escalate through dispute resolution if needed
 
-## Rebuild Relief's Advice
+## Rebuild Relief Tip
 
 We review your policy exclusions as part of managing your claim, identifying any exclusions the insurer may try to apply unfairly and preparing arguments to counter them.

@@ -27,4 +27,4 @@ For hail damage claims, assessors examine roofing materials, gutters, downpipes,
 
 ## Rebuild Relief's Role
 
-We ensure assessors see the full picture of your hail damage, not just the obvious impacts. Our team understands what to look for and advocates for comprehensive assessments.
+We work to make sure assessors see the full picture of your hail damage, not just the obvious impacts. Our team understands what to look for and advocates for comprehensive assessments.

@@ -1,7 +1,7 @@
 ---
 term: "Policyholder"
 slug: "policyholder"
-definition: "The person or entity who owns an insurance policy and is entitled to make claims and receive benefits under that policy."
+definition: "The person or entity who owns an insurance policy and is has the right to lodge claims and receive benefits in accordance with the policy terms."
 category: "People & Roles"
 letter: "P"
 relatedTerms: ["policy", "claim", "premium", "duty-of-disclosure", "authority-to-act"]
@@ -11,10 +11,12 @@ The **policyholder** (also called the *insured* or *policy owner*) is the person
 
 ## Policyholder Rights
 
+Subject to the terms and conditions of your policy, policyholders generally have the right to:
+
 - Lodge claims for insured events
 - Receive policy benefits and claim payments
 - Access policy documents and information
-- Be treated with utmost good faith by the insurer
+- Expect the insurer to act in accordance with the duty of utmost good faith
 - Dispute decisions through established processes
 - Cancel the policy and receive any applicable refund
 
@@ -44,4 +46,4 @@ Policies can have:
 
 ## Rebuild Relief Works for the Policyholder
 
-As claims managers, our duty is always to the policyholder — you. We represent your interests in every interaction with the insurer, assessor, and repairer.
+As claims managers, we work on behalf of the policyholder. We advocate for your interests throughout the claims process, including interactions with the insurer, assessor, and repairer.

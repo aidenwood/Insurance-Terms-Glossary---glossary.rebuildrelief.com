@@ -29,11 +29,11 @@ When you have a mortgage and lodge a hail damage claim:
 
 ## Practical Considerations
 
-- Check your mortgage contract for insurance requirements
-- Ensure your home insurance lists the correct lender
+- It may be helpful to review your mortgage contract for any insurance requirements
+- Homeowners with a mortgage may wish to verify that the correct lender is listed on their home insurance policy
 - Be aware that claim settlement cheques may include the lender's name
 - Communicate with your lender during the claims process
 
-## Rebuild Relief's Advice
+## Rebuild Relief Tip
 
 We coordinate with mortgage lenders as part of our claims management process, ensuring funds are released efficiently for repairs.

@@ -34,4 +34,4 @@ Impact damage is the primary damage type in hail claims. Large hailstones can co
 
 ## How Rebuild Relief Helps
 
-Rebuild Relief coordinates detailed impact assessments using qualified roof assessors who measure and photograph every point of impact. We compile comprehensive reports that demonstrate the full extent of damage, countering insurer attempts to downplay or classify functional damage as merely cosmetic.
+Rebuild Relief coordinates detailed impact assessments using qualified roof assessors who measure and photograph every point of impact. We compile comprehensive reports that demonstrate the full extent of damage, providing evidence to support the classification of damage where there may be differing views on whether it is functional or cosmetic.
