@@ -11,6 +11,8 @@ A **letter of demand** is a formal written communication sent to a person or org
 
 ## Key Elements of a Letter of Demand
 
+A letter of demand is a formal legal document. Policyholders should consider seeking legal advice before issuing one.
+
 A properly drafted letter of demand should include:
 
 - **Identification of parties** -- Full names and addresses of the claimant and the recipient
@@ -32,8 +34,8 @@ A properly drafted letter of demand should include:
 
 ## How It Relates to Hail and Storm Damage Claims
 
-Following catastrophe-level hail events in Queensland, insurers can face thousands of simultaneous claims. This pressure sometimes leads to underpayments, blanket denials, or excessive delays. A well-drafted letter of demand signals that the policyholder is informed, serious, and prepared to escalate -- often prompting a more favourable reassessment.
+Following catastrophe-level hail events in Queensland, insurers can face thousands of simultaneous claims. This pressure sometimes leads to underpayments, blanket denials, or excessive delays. A letter of demand formally communicates the policyholder's position and may prompt further review by the insurer.
 
 ## How Rebuild Relief Helps
 
-Rebuild Relief prepares and issues letters of demand on behalf of clients, drawing on detailed damage assessments, independent reports, and policy analysis. We ensure the letter is legally sound, evidence-backed, and positioned to achieve the best possible outcome before formal legal proceedings become necessary.
+Where a letter of demand may be appropriate, Rebuild Relief works with qualified legal professionals to support the process. We provide detailed damage assessments, independent reports, and policy analysis to help build a strong, evidence-backed case.

@@ -19,7 +19,7 @@ Insurers may consider negligence when assessing your claim:
 
 ## Important Protections
 
-Under the Insurance Contracts Act (Section 54), an insurer cannot refuse a claim solely because of an act or omission by the policyholder UNLESS that act or omission could reasonably be regarded as having caused or contributed to the loss.
+Section 54 of the Insurance Contracts Act provides certain protections for policyholders in relation to acts or omissions. However, its application is complex and depends on the specific circumstances of each case.
 
 ## Negligence in Hail Claims
 
@@ -29,7 +29,7 @@ An insurer might allege negligence if:
 - Gutters were blocked, worsening water damage
 - Emergency repairs were not undertaken promptly
 
-## Challenging Negligence Allegations
+## Options When Negligence Is Alleged
 
 If the insurer alleges negligence:
 1. Request specific details of the alleged negligence

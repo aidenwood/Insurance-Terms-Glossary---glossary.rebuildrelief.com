@@ -7,7 +7,7 @@ letter: "W"
 relatedTerms: ["utmost-good-faith", "dispute-resolution", "afca", "claim", "exclusion"]
 ---
 
-A **wrongful denial** occurs when an insurer rejects a valid insurance claim without proper legal or policy-based justification. This may constitute a breach of the insurer's duty of utmost good faith.
+A **wrongful denial** may occur when a policyholder believes their insurer has rejected a claim without adequate justification under the policy terms or applicable law. This may constitute a breach of the insurer's duty of utmost good faith.
 
 ## Signs of Wrongful Denial
 
@@ -25,15 +25,15 @@ A **wrongful denial** occurs when an insurer rejects a valid insurance claim wit
 - Claiming the property was not maintained when evidence shows it was
 - Denying based on a failure to mitigate when the policyholder acted reasonably
 
-## Your Rights
+## Options Available to Policyholders
 
-If your claim is denied:
-1. Request a detailed written explanation
-2. Review the specific policy clauses cited
-3. Gather evidence contradicting the denial
-4. Lodge an internal complaint (IDR)
-5. Escalate to AFCA if needed
-6. Consider legal advice for significant claims
+If your claim is denied, options that may be available include:
+1. Requesting a detailed written explanation
+2. Reviewing the specific policy clauses cited
+3. Gathering evidence contradicting the denial
+4. Lodging an internal complaint (IDR)
+5. Escalating to AFCA if needed
+6. Considering legal advice for significant claims
 
 ## Legal Protections
 
@@ -44,4 +44,4 @@ If your claim is denied:
 
 ## Rebuild Relief's Response to Wrongful Denials
 
-We challenge wrongful denials head-on, preparing detailed submissions with evidence and legal argument. Our experience with insurer denial patterns means we know how to effectively counter the most common reasons used to reject hail damage claims.
+We respond to claim denials by preparing detailed submissions supported by evidence and policy-based reasoning. Our experience with insurer denial patterns means we know how to effectively counter the most common reasons used to reject hail damage claims.
