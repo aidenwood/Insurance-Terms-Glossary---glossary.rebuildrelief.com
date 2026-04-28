@@ -42,4 +42,4 @@ For consequential damage claims:
 
 ## Rebuild Relief's Proactive Approach
 
-We monitor for consequential damage throughout the repair process, ensuring all secondary impacts are captured in the claim before the case is closed.
+We monitor for consequential damage throughout the repair process, so that all secondary impacts are captured in the claim before the case is closed.

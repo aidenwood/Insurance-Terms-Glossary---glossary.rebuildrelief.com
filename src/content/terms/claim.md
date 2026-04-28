@@ -32,4 +32,4 @@ Most policies require you to lodge claims promptly — typically within 12 month
 
 ## Rebuild Relief's Claims Management
 
-We handle the entire claims process from lodgement to settlement, ensuring your claim is properly documented, fairly assessed, and promptly resolved.
+We handle the entire claims process from lodgement to settlement, working to have your claim properly documented, fairly assessed, and promptly resolved.

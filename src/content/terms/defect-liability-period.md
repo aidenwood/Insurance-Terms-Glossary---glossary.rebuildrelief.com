@@ -40,4 +40,4 @@ Under the Queensland Building and Construction Commission Act 1991, homeowners h
 
 ## How Rebuild Relief Protects Policyholders
 
-We conduct thorough inspections before and during the defect liability period, documenting any issues and ensuring contractors return to rectify defects promptly. Our oversight means policyholders do not miss the window to raise legitimate concerns about repair quality.
+We conduct thorough inspections before and during the defect liability period, documenting any issues and and working to have contractors return to rectify defects promptly. Our oversight means policyholders do not miss the window to raise legitimate concerns about repair quality.

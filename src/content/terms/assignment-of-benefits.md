@@ -25,4 +25,4 @@ An **Assignment of Benefits (AOB)** is a document that allows a policyholder to 
 
 ## In Queensland
 
-AOB arrangements are less common in Australia than in the US. In Queensland, claims management companies like Rebuild Relief typically work *with* the policyholder rather than taking over the claim entirely, ensuring you remain informed and in control throughout the process.
+AOB arrangements are less common in Australia than in the US. In Queensland, claims management companies like Rebuild Relief typically work *with* the policyholder rather than taking over the claim entirely, so that you remain informed and in control throughout the process.

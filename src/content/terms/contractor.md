@@ -41,4 +41,4 @@ Look for:
 
 ## Rebuild Relief's Contractor Coordination
 
-We oversee the repair process, ensuring contractors deliver quality work that matches the approved scope. We also mediate between the contractor and insurer when issues arise.
+We oversee the repair process, helping to confirm contractors deliver quality work that matches the approved scope. We also mediate between the contractor and insurer when issues arise.

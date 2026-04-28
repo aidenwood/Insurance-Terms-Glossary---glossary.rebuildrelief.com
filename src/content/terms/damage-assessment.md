@@ -34,4 +34,4 @@ Hail damage assessments require particular expertise:
 
 ## Rebuild Relief's Damage Assessment Process
 
-We conduct thorough independent damage assessments before the insurer's assessor arrives, ensuring we have comprehensive documentation of all damage. This helps support a thorough and well-documented claim.
+We conduct thorough independent damage assessments before the insurer's assessor arrives, so that we have comprehensive documentation of all damage. This helps support a thorough and well-documented claim.

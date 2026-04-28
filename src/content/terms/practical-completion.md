@@ -45,4 +45,4 @@ Practical completion is typically determined by:
 
 ## How Rebuild Relief Manages Practical Completion
 
-We attend completion inspections and prepare detailed defect lists, ensuring the work genuinely meets the agreed scope before sign-off. If a contractor or insurer pushes for premature completion, we advocate for the policyholder's interest in having all significant work finished before the claim transitions to the defect liability phase.
+We attend completion inspections and prepare detailed defect lists, checking that the work genuinely meets the agreed scope before sign-off. If a contractor or insurer pushes for premature completion, we advocate for the policyholder's interest in having all significant work finished before the claim transitions to the defect liability phase.

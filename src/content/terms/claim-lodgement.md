@@ -41,4 +41,4 @@ Under the Insurance Contracts Act 1984, there is no strict statutory deadline fo
 
 ## How Rebuild Relief Assists with Lodgement
 
-We help policyholders lodge their claims correctly from the start, ensuring all damage is documented, the right policy sections are engaged, and the insurer has a clear picture of the loss. Getting lodgement right sets the foundation for a fair and efficient claims outcome.
+We help policyholders lodge their claims correctly from the start, working to have all damage documented, the right policy sections are engaged, and the insurer has a clear picture of the loss. Getting lodgement right sets the foundation for a fair and efficient claims outcome.

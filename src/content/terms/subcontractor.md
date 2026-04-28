@@ -43,4 +43,4 @@ Subcontractor availability is strained after major hail events:
 
 ## Rebuild Relief's Oversight
 
-We monitor subcontractor work quality throughout the repair process, ensuring each trade delivers to the approved scope and standard.
+We monitor subcontractor work quality throughout the repair process, checking that each trade delivers to the approved scope and standard.

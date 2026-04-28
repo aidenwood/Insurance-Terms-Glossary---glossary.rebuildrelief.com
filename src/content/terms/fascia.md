@@ -44,4 +44,4 @@ Fascia damage is often claimed alongside gutter and roofline repairs. Insurers m
 
 ## How Rebuild Relief Helps
 
-We document all fascia damage as part of our comprehensive roofline assessment. We differentiate between pre-existing deterioration and fresh storm damage, ensuring your claim accurately reflects the event-related repairs needed.
+We document all fascia damage as part of our comprehensive roofline assessment. We differentiate between pre-existing deterioration and fresh storm damage, so that your claim accurately reflects the event-related repairs needed.

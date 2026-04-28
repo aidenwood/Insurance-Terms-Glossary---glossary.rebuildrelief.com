@@ -39,4 +39,4 @@ Make safe costs are covered:
 
 ## Rebuild Relief's Make Safe Process
 
-We coordinate make-safe work as our first response, ensuring safety while preserving evidence. Our trusted contractors document the damage they observe during make-safe operations.
+We coordinate make-safe work as our first response, prioritising safety while preserving evidence. Our trusted contractors document the damage they observe during make-safe operations.

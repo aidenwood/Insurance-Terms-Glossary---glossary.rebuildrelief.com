@@ -40,4 +40,4 @@ After a hailstorm damages a strata building:
 
 ## Rebuild Relief and Strata Claims
 
-We work with body corporates and individual lot owners to manage hail damage claims on strata properties, ensuring coordinated claims that capture all damage to both common and individual property.
+We work with body corporates and individual lot owners to manage hail damage claims on strata properties, working toward coordinated claims that capture all damage to both common and individual property.

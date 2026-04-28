@@ -39,4 +39,4 @@ Under the General Insurance Code of Practice, policyholders can:
 
 ## How Rebuild Relief Supports Field Assessments
 
-We attend field assessments alongside policyholders or on their behalf, ensuring the assessor captures all damage. Our building expertise means we can identify issues that may be overlooked and raise them during the inspection rather than disputing the scope after the fact.
+We attend field assessments alongside policyholders or on their behalf, helping to confirm the assessor captures all damage. Our building expertise means we can identify issues that may be overlooked and raise them during the inspection rather than disputing the scope after the fact.

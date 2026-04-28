@@ -26,4 +26,4 @@ After lodging a hail damage claim, your insurer may send an adjuster to inspect 
 
 ## How Rebuild Relief Helps
 
-We attend adjuster inspections with you, ensuring all damage is properly documented and nothing is overlooked during the assessment process.
+We attend adjuster inspections with you, working to have all damage properly documented so nothing is overlooked during the assessment process.

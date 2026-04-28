@@ -37,4 +37,4 @@ Many types of hail damage fall between purely functional and purely cosmetic:
 
 ## Rebuild Relief's Approach
 
-We work to demonstrate how damage classified as "cosmetic" by insurers has real functional implications, ensuring your claim captures the full scope of necessary repairs.
+We work to demonstrate how damage classified as "cosmetic" by insurers has real functional implications, so that your claim captures the full scope of necessary repairs.

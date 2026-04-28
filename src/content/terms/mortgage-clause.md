@@ -36,4 +36,4 @@ When you have a mortgage and lodge a hail damage claim:
 
 ## Rebuild Relief Tip
 
-We coordinate with mortgage lenders as part of our claims management process, ensuring funds are released efficiently for repairs.
+We coordinate with mortgage lenders as part of our claims management process, working to have funds released efficiently for repairs.
