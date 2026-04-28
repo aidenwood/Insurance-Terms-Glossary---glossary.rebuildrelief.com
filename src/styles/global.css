@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Rebuild Relief brand palette */
+  --color-brand-50: #edf9fb;
+  --color-brand-100: #d3f1f6;
+  --color-brand-200: #a8e3ed;
+  --color-brand-300: #7dd1e2;
+  --color-brand-400: #47B1CC;
+  --color-brand-500: #429DB4;
+  --color-brand-600: #347d90;
+  --color-brand-700: #285e6c;
+  --color-brand-800: #1a3f49;
+  --color-brand-900: #001B51;
+  --color-brand-950: #001236;
+
+  /* Accent colors from palette */
+  --color-accent: #E8C100;
+  --color-accent-hover: #d4b000;
+  --color-cyan: #00D3DD;
+  --color-green: #32BA39;
+  --color-green-dark: #27912C;
+  --color-orange: #FFA600;
+  --color-red: #FF0505;
+
+  /* Surface colors for dark mode */
+  --color-surface-light: #ffffff;
+  --color-surface-dark: #0f1a2e;
+  --color-surface-dark-alt: #162036;
+  --color-surface-dark-elevated: #1c2a44;
+
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-gray-900 antialiased;
+  font-family: var(--font-sans);
+}
+
+.dark body {
+  @apply bg-surface-dark text-gray-100;
+}
+
+/* Cmd+K modal backdrop */
+.cmdk-overlay {
+  @apply fixed inset-0 z-50 bg-black/50 backdrop-blur-sm;
+}
+
+.dark .cmdk-overlay {
+  @apply bg-black/70;
+}
+
+/* Scrollbar styling for dark mode */
+.dark ::-webkit-scrollbar {
+  width: 8px;
+}
+.dark ::-webkit-scrollbar-track {
+  background: var(--color-surface-dark);
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: var(--color-surface-dark-elevated);
+  border-radius: 4px;
+}

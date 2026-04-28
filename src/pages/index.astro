@@ -1,0 +1,270 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const terms = await getCollection('terms');
+const sorted = terms.sort((a, b) => a.data.term.localeCompare(b.data.term));
+
+// Group by letter
+const byLetter = new Map<string, typeof sorted>();
+for (const term of sorted) {
+  const letter = term.data.letter.toUpperCase();
+  if (!byLetter.has(letter)) byLetter.set(letter, []);
+  byLetter.get(letter)!.push(term);
+}
+
+// Group by category
+const byCategory = new Map<string, typeof sorted>();
+for (const term of sorted) {
+  if (!byCategory.has(term.data.category)) byCategory.set(term.data.category, []);
+  byCategory.get(term.data.category)!.push(term);
+}
+const sortedCategories = [...byCategory.keys()].sort();
+
+const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+const title = 'Insurance Glossary — 150+ Insurance Terms Explained | Rebuild Relief';
+const description = 'Comprehensive Australian insurance glossary with 150+ terms explained in plain language. Understand your policy, claims process, and rights. By Rebuild Relief — QLD hail & storm damage specialists.';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'DefinedTermSet',
+  name: 'Rebuild Relief Insurance Glossary',
+  description,
+  url: 'https://glossary.rebuildrelief.com.au',
+  hasDefinedTerm: sorted.map((t) => ({
+    '@type': 'DefinedTerm',
+    name: t.data.term,
+    description: t.data.definition,
+    url: `https://glossary.rebuildrelief.com.au/terms/${t.data.slug}/`,
+  })),
+};
+---
+
+<BaseLayout title={title} description={description}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </Fragment>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-b from-brand-900 to-brand-800 dark:from-surface-dark dark:to-surface-dark-alt text-white py-16">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">
+        Insurance Terms Glossary
+      </h1>
+      <p class="mt-4 text-lg text-brand-200 dark:text-brand-300 max-w-2xl mx-auto">
+        {sorted.length}+ insurance terms explained in plain Australian English. Understand your policy, your rights, and the claims process.
+      </p>
+      <p class="mt-2 text-sm text-brand-300 dark:text-brand-400">
+        By <a href="https://rebuildrelief.com.au" class="underline hover:text-white transition-colors" target="_blank" rel="noopener noreferrer">Rebuild Relief</a> — QLD hail &amp; storm damage claims specialists
+      </p>
+
+      <!-- Mobile search trigger -->
+      <button
+        id="cmdk-trigger-hero"
+        class="mt-6 sm:hidden inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white/10 border border-white/20 text-sm text-white/80"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+        Search terms...
+      </button>
+    </div>
+  </section>
+
+  <!-- Search + A-Z Nav -->
+  <section class="sticky top-0 z-10 bg-white dark:bg-surface-dark border-b border-gray-200 dark:border-white/10 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-3">
+      <!-- Search -->
+      <div class="relative mb-3">
+        <svg class="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400 dark:text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+        <input
+          type="search"
+          id="glossary-search"
+          placeholder="Search insurance terms..."
+          class="w-full pl-10 pr-4 py-2.5 border border-gray-300 dark:border-white/15 rounded-lg text-sm bg-white dark:bg-surface-dark-elevated text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-brand-400 focus:border-brand-400"
+        />
+      </div>
+      <!-- Alpha nav -->
+      <nav aria-label="Alphabetical navigation" class="flex flex-wrap gap-1 justify-center">
+        {alphabet.map((letter) => {
+          const hasTerms = byLetter.has(letter);
+          return hasTerms ? (
+            <a
+              href={`#letter-${letter}`}
+              class="w-8 h-8 flex items-center justify-center rounded text-sm font-medium text-brand-500 dark:text-brand-400 hover:bg-brand-50 dark:hover:bg-white/5 transition-colors"
+            >
+              {letter}
+            </a>
+          ) : (
+            <span class="w-8 h-8 flex items-center justify-center rounded text-sm text-gray-300 dark:text-gray-600">
+              {letter}
+            </span>
+          );
+        })}
+      </nav>
+    </div>
+  </section>
+
+  <!-- Category filters -->
+  <section class="max-w-5xl mx-auto px-4 pt-6">
+    <div class="flex flex-wrap gap-2">
+      <button class="category-btn active px-3 py-1.5 rounded-full text-xs font-medium bg-brand-500 text-white transition-colors" data-category="all">
+        All ({sorted.length})
+      </button>
+      {sortedCategories.map((cat) => (
+        <button
+          class="category-btn px-3 py-1.5 rounded-full text-xs font-medium bg-gray-100 dark:bg-surface-dark-elevated text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-white/10 transition-colors"
+          data-category={cat}
+        >
+          {cat} ({byCategory.get(cat)!.length})
+        </button>
+      ))}
+    </div>
+  </section>
+
+  <!-- Term listings by letter -->
+  <section class="max-w-5xl mx-auto px-4 py-8" id="glossary-list">
+    {[...byLetter.entries()].map(([letter, letterTerms]) => (
+      <div class="letter-group mb-10" id={`letter-${letter}`} data-letter={letter}>
+        <div class="flex items-center gap-3 mb-4 sticky top-[120px] bg-white dark:bg-surface-dark py-2 z-[5]">
+          <span class="flex-shrink-0 w-10 h-10 rounded-lg bg-brand-500 text-white font-bold text-lg flex items-center justify-center">
+            {letter}
+          </span>
+          <div class="flex-1 h-px bg-gray-200 dark:bg-white/10"></div>
+          <span class="text-xs text-gray-400 dark:text-gray-500 font-medium">{letterTerms.length} terms</span>
+        </div>
+        <div class="grid gap-3">
+          {letterTerms.map((term) => (
+            <a
+              href={`/terms/${term.data.slug}/`}
+              class="term-card group block p-4 rounded-lg border border-gray-200 dark:border-white/10 hover:border-brand-400 dark:hover:border-brand-400/50 hover:shadow-sm transition-all bg-white dark:bg-surface-dark-alt"
+              data-term={term.data.term.toLowerCase()}
+              data-definition={term.data.definition.toLowerCase()}
+              data-category={term.data.category}
+            >
+              <div class="flex items-start justify-between gap-4">
+                <div class="flex-1 min-w-0">
+                  <h3 class="font-semibold text-gray-900 dark:text-gray-100 group-hover:text-brand-500 dark:group-hover:text-brand-400 transition-colors">
+                    {term.data.term}
+                  </h3>
+                  <p class="mt-1 text-sm text-gray-500 dark:text-gray-400 line-clamp-2">
+                    {term.data.definition}
+                  </p>
+                </div>
+                <span class="flex-shrink-0 px-2 py-0.5 rounded text-[11px] font-medium bg-gray-100 dark:bg-white/5 text-gray-500 dark:text-gray-400">
+                  {term.data.category}
+                </span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    ))}
+
+    <!-- No results message -->
+    <div id="no-results" class="hidden text-center py-16">
+      <p class="text-gray-500 dark:text-gray-400 text-lg">No terms found matching your search.</p>
+      <button id="clear-search" class="mt-2 text-brand-500 hover:underline text-sm">Clear search</button>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-brand-900 dark:bg-surface-dark-alt text-white py-12">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="text-2xl font-bold mb-3">Need help with a hail or storm damage claim?</h2>
+      <p class="text-brand-200 dark:text-brand-300 mb-6">
+        Rebuild Relief manages insurance claims for homeowners across Queensland. We handle everything from lodgement to settlement, ensuring you receive a fair outcome.
+      </p>
+      <a
+        href="https://rebuildrelief.com.au"
+        class="inline-flex items-center gap-2 px-6 py-3 bg-accent text-brand-900 font-bold rounded-lg hover:bg-accent-hover transition-colors"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Get in Touch
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
+      </a>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const searchInput = document.getElementById('glossary-search') as HTMLInputElement;
+  const termCards = document.querySelectorAll<HTMLElement>('.term-card');
+  const letterGroups = document.querySelectorAll<HTMLElement>('.letter-group');
+  const noResults = document.getElementById('no-results')!;
+  const clearSearch = document.getElementById('clear-search');
+  const categoryBtns = document.querySelectorAll<HTMLButtonElement>('.category-btn');
+  const heroTrigger = document.getElementById('cmdk-trigger-hero');
+
+  let activeCategory = 'all';
+
+  function filterTerms() {
+    const query = searchInput.value.toLowerCase().trim();
+    let visibleCount = 0;
+
+    termCards.forEach((card) => {
+      const term = card.dataset.term || '';
+      const definition = card.dataset.definition || '';
+      const category = card.dataset.category || '';
+
+      const matchesSearch = !query || term.includes(query) || definition.includes(query);
+      const matchesCategory = activeCategory === 'all' || category === activeCategory;
+      const visible = matchesSearch && matchesCategory;
+
+      card.style.display = visible ? '' : 'none';
+      if (visible) visibleCount++;
+    });
+
+    letterGroups.forEach((group) => {
+      const visibleCards = group.querySelectorAll<HTMLElement>('.term-card:not([style*="display: none"])');
+      group.style.display = visibleCards.length > 0 ? '' : 'none';
+    });
+
+    noResults.classList.toggle('hidden', visibleCount > 0);
+  }
+
+  searchInput?.addEventListener('input', filterTerms);
+
+  clearSearch?.addEventListener('click', () => {
+    searchInput.value = '';
+    activeCategory = 'all';
+    categoryBtns.forEach((btn) => {
+      const isAll = btn.dataset.category === 'all';
+      btn.classList.toggle('bg-brand-500', isAll);
+      btn.classList.toggle('text-white', isAll);
+      btn.classList.toggle('bg-gray-100', !isAll);
+      btn.classList.toggle('dark:bg-surface-dark-elevated', !isAll);
+      btn.classList.toggle('text-gray-700', !isAll);
+      btn.classList.toggle('dark:text-gray-300', !isAll);
+    });
+    filterTerms();
+  });
+
+  categoryBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeCategory = btn.dataset.category || 'all';
+      categoryBtns.forEach((b) => {
+        const isActive = b === btn;
+        b.classList.toggle('bg-brand-500', isActive);
+        b.classList.toggle('text-white', isActive);
+        b.classList.toggle('bg-gray-100', !isActive);
+        b.classList.toggle('dark:bg-surface-dark-elevated', !isActive);
+        b.classList.toggle('text-gray-700', !isActive);
+        b.classList.toggle('dark:text-gray-300', !isActive);
+      });
+      filterTerms();
+    });
+  });
+
+  // Mobile hero search trigger opens Cmd+K modal
+  heroTrigger?.addEventListener('click', () => {
+    const modal = document.getElementById('cmdk-modal');
+    const input = document.getElementById('cmdk-input') as HTMLInputElement;
+    if (modal) {
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => input?.focus(), 50);
+    }
+  });
+</script>
